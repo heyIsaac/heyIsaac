@@ -9,7 +9,7 @@ Este repositório apresenta Isaac Lima de Andrade (Isaac Andrade, Aizaki) no Git
 - Dê precedência à identidade de Isaac, às decisões de projeto e às demonstrações de uso. O visual pode combinar arcade, retrofuturismo, pixel art e composição editorial. Use referências para identificar soluções, com desenho e código autorais.
 - Verifique afirmações, tecnologias e destinos nos projetos públicos. Use somente informações profissionais autorizadas. O perfil pode mencionar atuação e responsabilidades públicas sem expor telas, dados ou resultados confidenciais.
 - Isaac escolheu o Laboratório Arcade. Consulte `docs/evolucao.md` e `docs/previas.html` para o histórico das propostas. As duas versões do perfil compartilham as artes em `assets/aizaki/`.
-- Mantenha as quatro capas localizadas em duas fileiras de dois projetos, com largura de 49% por capa, como na versão original. As demonstrações ampliadas ficam no bloco expansível da galeria. As animações se repetem em loop e respeitam a preferência por movimento reduzido.
+- Mantenha as quatro capas localizadas em duas fileiras de dois projetos, com largura de 49% por capa, como na versão original. As demonstrações ampliadas ficam abertas logo abaixo das capas, sem blocos expansíveis, cada uma com um parágrafo em primeira pessoa. O texto corre em prosa, sem títulos de seção. As animações se repetem em loop e respeitam a preferência por movimento reduzido.
 
 ## GitHub e acessibilidade
 
