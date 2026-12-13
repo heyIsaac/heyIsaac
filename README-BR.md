@@ -1,78 +1,65 @@
-<table align="right">
- 	<tr>
-		<td>
-			<a href="https://github.com/heyIsaac/heyIsaac/blob/main/README.md">:us: English</a>
-		</td>
-	</tr>
- 	<tr>
-		<td>
-			<a href="https://github.com/heyIsaac/heyIsaac/blob/main/README-BR.md">:brazil: Português</a>
-		</td>
-	</tr>
-</table>
-<h2></h2>
-<header> 
-	<div align="center">
-		<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=55&duration=3000&pause=700&color=fff&center=true&vCenter=true&random=false&width=1000&height=85&lines=Olá%2C+Dev_;Seja+Bem-Vindo(a)+%3A%29_" alt="Typing SVG"/>
-	</div>
-	<section align='left'>
-		<img src="https://komarev.com/ghpvc/?username=heyIsaac&label=Profile%20views&color=ff33ff&style=flat" alt="Followers" />
-		<img src="https://img.shields.io/github/stars/heyIsaac?affiliations=OWNER%2CCOLLABORATOR&color=ff33ff&style=flat" alt="Stars"/>
-	</section>	 
-</header>
-<main>
-	<table>
-		<tr> 
-			<td>
-				<h2><img src="https://user-images.githubusercontent.com/74038190/218265814-3084a4ba-809c-4135-afc0-8685d0f634b3.gif" width="50px"/> Quem sou eu?</h2>
-				<p>
-Olá <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" height="20px">, o meu nome é Isaac e tenho 18 anos. A minha carreira na área da tecnologia começou cedo, pois tive um contacto significativo com este universo desde a infância. Sempre fui fascinado por coisas modernas como telemóveis e computadores. Foi assim que descobri a minha paixão pela informática e, mais tarde, pela programação.
+[English](./README.md) · **Português**
 
-Desde então, tenho mergulhado diariamente neste vasto mundo, procurando melhorar os meus conhecimentos e sonhando em tornar-me um profissional da área. Sou técnico de informática e estou atualmente cursando Engenharia de Software. Vamos construir o futuro juntos!
-				</p>
-				<p>- Pretendo uma carreira como programador Full-Stack com uma especialidade em UI/UX Designer </p>
-				<p>- Estou atualmente cursando Engenharia de Software </p>
-    				<p>- Priorizo qualidade ao invés de quantidade </p>
-				<p>- Possuo a mentalidade que meus projetos devem ser acessíveis para todos </p>
-				<p>- Estou sempre aberto a aprender coisas novas! </p>
-			</td>
-		</tr>
-	</table>
- 	<table>
-  	<tr>
-			<td>	
-				<h2> <img src="https://user-images.githubusercontent.com/74038190/216655813-c9147cb2-cfee-4955-b591-52cac08f1f60.gif" width="35px"/> Technologies </h2>
-				<img src="https://img.shields.io/badge/react-blue.svg?style=for-the-badge&logo=react&logoColor=white"/>
-    				<img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white"/>
-    				<img src="https://img.shields.io/badge/tailwind-blue.svg?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-				<img src="https://img.shields.io/badge/sass-hotpink.svg?style=for-the-badge&logo=sass&logoColor=white"/>
-    				<img src="https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=white" />
-				<img src="https://img.shields.io/badge/TypeScript-blue?style=for-the-badge&logo=typescript&logoColor=white" />
-				<img src="https://img.shields.io/badge/spring-green?style=for-the-badge&logo=spring&logoColor=white" />
-				<img src="https://img.shields.io/badge/.NET-purple?style=for-the-badge&logo=dotnet&logoColor=white"/> 
-    				<img src="https://img.shields.io/badge/csharp-purple?style=for-the-badge&logo=c&logoColor=white"/>
-				<img src="https://img.shields.io/badge/-mysql-orange?style=for-the-badge&logo=mysql&logoColor=white"/>
-				<img src="https://img.shields.io/badge/Postgresql-blue?style=for-the-badge&logo=postgresql&logoColor=white" />
-			</td>
-   			<td>
-   				<h2><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="24px"/> Ferramentas</h2>
-				<img src="https://img.shields.io/badge/Canva-blue?style=for-the-badge&logo=canva&logoColor=white">
-				<img src="https://img.shields.io/badge/-GitHub-black?style=for-the-badge&logo=github&logoColor=white"/>
-				<img src="https://img.shields.io/badge/-Git-red?style=for-the-badge&logo=git&&logoColor=white"/>
-    				<img src="https://img.shields.io/badge/figma-blue?style=for-the-badge&logo=figma&logoColor=white"/>
-    				<img src="https://img.shields.io/badge/-postman-red?style=for-the-badge&logo=postman&&logoColor=white"/>
-				<img src="https://img.shields.io/badge/-swagger-green?style=for-the-badge&logo=swagger&&logoColor=white"/>
-    				<img src="https://img.shields.io/badge/-docker-blue?style=for-the-badge&logo=docker&&logoColor=white"/>
-      			</td>
-		</tr>
-  	<table/>
-   	<div name='Cobrinha'>
-		<table align='center'>
-  			<tr>
-                              <td>
-                                   <img src="https://github.com/DevSaLLein/DevSaLLein/blob/output/github-contribution-grid-snake-dark.svg" width="100%" >
-                              </td>
-                        </tr>
-		</table>
-	</div>
-</main>	
+<img width="100%" src="./assets/aizaki/lab.svg" alt="Isaac Andrade · Aizaki Creative Lab · Product Design + Design Engineering">
+
+Oi, sou o **Isaac Andrade**, Product Designer na **ilegra**. Moro em Fortaleza e trabalho com design e desenvolvimento de interfaces para web e mobile.
+
+Minha parte favorita de Design Engineering? Acompanhar um componente desde o primeiro rascunho no Figma até o que acontece quando alguém aperta `Tab`.
+
+[Portfólio ↗](https://aizaki.space) · [Fale comigo ↗](mailto:devzac.andrade@gmail.com) · [Todos os repositórios ↗](https://github.com/heyIsaac?tab=repositories)
+
+## 🎮 Escolha um projeto
+
+<p align="center">
+  <a href="https://github.com/heyIsaac/Anomaly"><img width="49%" src="./assets/aizaki/anomaly-pt.svg" alt="ANOMALY · Investigue preços atípicos em compras públicas"></a>
+  <a href="https://github.com/heyIsaac/Orbita"><img width="49%" src="./assets/aizaki/orbita-pt.svg" alt="Órbita · Acompanhe seus hábitos com a Lyra"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/heyIsaac/Guia-Flui"><img width="49%" src="./assets/aizaki/flui-pt.svg" alt="Guia Flui · Compare pontos de recarga no Brasil"></a>
+  <a href="https://github.com/heyIsaac/cpp-terrain-project"><img width="49%" src="./assets/aizaki/terrain-pt.svg" alt="Terrain 3D · Transforme um desenho em paisagem"></a>
+</p>
+
+**Teste ao vivo** · [Abra o ANOMALY ↗](https://anomaly-jalau.vercel.app/) e veja como o preço de uma compra pública se compara ao de contratos semelhantes. Um valor fora do padrão é uma pista para investigar, sem presumir irregularidade.
+
+<details>
+<summary><b>Por dentro do código · Quatro projetos, quatro perguntas de design</b></summary>
+
+- [ANOMALY](https://github.com/heyIsaac/Anomaly) — Como explicar um valor atípico sem dar uma aula de estatística? Usei uma régua de quartis para mostrar onde o preço se encaixa. `Next.js` `FastAPI` `PostgreSQL`
+- [Órbita](https://github.com/heyIsaac/Orbita) — E se registrar hábitos fosse tão simples quanto conversar? A Lyra recebe mensagens de voz e texto. `React Native` `Expo` `Supabase`
+- [Guia Flui](https://github.com/heyIsaac/Guia-Flui) — Onde vale a pena carregar o carro? O app ajuda motoristas a encontrar e comparar pontos de recarga no Brasil. `Expo` `Supabase`
+- [Terrain 3D](https://github.com/heyIsaac/cpp-terrain-project) — Como seria um traço feito à mão se virasse uma montanha? O experimento transforma desenhos 2D em terrenos 3D. `C++`
+
+</details>
+
+## 🧰 Na minha bancada
+
+- **Design de produto** · Pesquisa com usuários, testes de usabilidade e prototipação no Figma
+- **Design systems** · Variantes de componentes, Storybook e acessibilidade (WCAG)
+- **Web** · TypeScript, React, Next.js e Tailwind CSS
+- **Mobile** · React Native, Expo e SwiftUI
+
+Ultimamente, tenho explorado como documentar foco do teclado, carregamento e erros em um design system com a mesma clareza que a gente documenta cores e espaçamentos.
+
+<details>
+<summary><b>🗺️ Como cheguei até aqui</b></summary>
+
+- **2023 · SOP-CE** — Ajudei a digitalizar o processo de gestão de deslocamentos, que era feito em papel.
+- **2024–25 · IFCE** — Desenhei e desenvolvi aplicativos nativos para iOS com Swift e SwiftUI.
+- **2025 · Super Brasil Telessaúde** — Desenhei a experiência mobile e implementei o cadastro de pacientes e as videochamadas em React Native.
+- **2025–26 · ilegra** — Entrei como estagiário de Product Design e fui efetivado como Product Designer Júnior. Trabalho com pesquisa, protótipos e design systems.
+
+Estudo Web Design na **FIAP** e Engenharia de Software na **Jala University**.
+
+</details>
+
+<details>
+<summary><b>👾 Fase bônus · Conheça o Káki</b></summary>
+
+Esse monitor com orelhas de gato é o Káki, mascote do laboratório. Quando saio do Figma, provavelmente estou jogando ou mexendo nas [minhas configurações do Arch Linux com Hyprland](https://github.com/heyIsaac/myDotfiles).
+
+</details>
+
+<img width="100%" src="./assets/aizaki/kaki.svg" alt="Káki correndo atrás de estrelas em uma grade de pixels">
+
+**Tem um componente divertido de desenhar e difícil de implementar?** [Me conta ↗](mailto:devzac.andrade@gmail.com)
