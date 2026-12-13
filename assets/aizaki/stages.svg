@@ -4,7 +4,7 @@
   <style>
     text { font: bold 32px "Trebuchet MS", Arial, sans-serif; text-anchor: middle; fill: #fff2da; }
     .years text { font: bold 32px Consolas, monospace; fill: #ceff78; }
-    .hop { animation: hop 1.6s steps(5) 2; }
+    .hop { animation: hop 2.4s steps(5) infinite; }
     @keyframes hop { 0%, 50%, 100% { transform: translateY(0); } 25% { transform: translateY(-3px); } }
     @media (prefers-reduced-motion: reduce) { .hop { animation: none; } }
   </style>

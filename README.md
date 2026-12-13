@@ -6,9 +6,24 @@ Hey, I'm **Isaac Andrade**, a Product Designer at **ilegra** based in Fortaleza,
 
 My favorite part of design engineering? Following a component from its first sketch in Figma all the way to what happens when someone presses `Tab`.
 
-[Portfolio](https://aizaki.space) · [Email me](mailto:devzac.andrade@gmail.com) · [Repositories](https://github.com/heyIsaac?tab=repositories)
+[Portfolio ↗](https://aizaki.space) · [Email me ↗](mailto:devzac.andrade@gmail.com) · [Browse my repositories ↗](https://github.com/heyIsaac?tab=repositories)
 
-## Projects in motion
+## 🎮 Pick a project
+
+<p align="center">
+  <a href="https://github.com/heyIsaac/Anomaly"><img width="49%" src="./assets/aizaki/anomaly-en.svg" alt="ANOMALY · Explore unusual prices in public procurement"></a>
+  <a href="https://github.com/heyIsaac/Orbita"><img width="49%" src="./assets/aizaki/orbita-en.svg" alt="Órbita · Track daily habits with Lyra"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/heyIsaac/Guia-Flui"><img width="49%" src="./assets/aizaki/flui-en.svg" alt="Guia Flui · Compare EV charging stations in Brazil"></a>
+  <a href="https://github.com/heyIsaac/cpp-terrain-project"><img width="49%" src="./assets/aizaki/terrain-en.svg" alt="Terrain 3D · Turn a sketch into a landscape"></a>
+</p>
+
+**Try it out** · [Open ANOMALY ↗](https://anomaly-jalau.vercel.app/) to see how a public purchase compares with similar contracts. A price outlier is a starting point for a question, never a verdict.
+
+<details>
+<summary><b>See all four animated demos and the code</b></summary>
 
 <a href="https://github.com/heyIsaac/Anomaly"><img width="100%" src="./assets/aizaki/demo-anomaly.svg" alt="ANOMALY · A price marked against the quartiles of comparable contracts."></a>
 
@@ -33,6 +48,8 @@ Where should I charge my car? Drivers can find and compare EV charging stations 
 **[Terrain 3D](https://github.com/heyIsaac/cpp-terrain-project)** · `C++`
 
 What would a hand-drawn line look like as a mountain range? This experiment turns 2D sketches into 3D terrain.
+
+</details>
 
 ## Tool inventory
 
@@ -69,8 +86,8 @@ Each column is a week, with Sunday at the top. Water marks days with no contribu
 
 That little monitor with cat ears is Káki, the lab mascot. When I'm away from Figma, I'm probably playing a game or tweaking [my Arch Linux + Hyprland setup](https://github.com/heyIsaac/myDotfiles).
 
-<img width="100%" src="./assets/aizaki/kaki.svg" alt="Káki jumps for a star and gets heart-shaped eyes.">
-
 </details>
+
+<img width="100%" src="./assets/aizaki/kaki.svg" alt="Káki jumps for a star and gets heart-shaped eyes.">
 
 **Have a component that's fun to design and tricky to build?** [Tell me about it ↗](mailto:devzac.andrade@gmail.com)

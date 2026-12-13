@@ -3,19 +3,19 @@
   @keyframes float { 42% { transform: translateY(-12px) } }
   @keyframes look {
     20%, 41% { transform: translate(-17px, 6px) }
-    47% { transform: scaleY(.05) }
+    47% { transform: scaleY(.12); opacity: 1 }
     52%, 87% { opacity: 0 }
-    92% { transform: scaleY(.06) }
+    92% { transform: scaleY(.12); opacity: 1 }
   }
   @keyframes smile { 0%, 47%, 92%, 100% { opacity: 0 } 52%, 87% { opacity: 1 } }
   @keyframes steer { 22%, 41% { transform: translate(34px, -16px) } 47% { transform: translate(28px, -9px) } }
   @keyframes sparkle { 40% { transform: scale(.7) rotate(20deg) } 65% { transform: scale(1.18) } }
-  .float { animation: float 4.6s ease-in-out }
-  .steer { animation: steer 4.6s ease-in-out }
+  .float { animation: float 5.6s ease-in-out infinite }
+  .steer { animation: steer 5.6s ease-in-out infinite }
   .blink, .glint { transform-box: fill-box; transform-origin: center }
-  .blink { animation: look 4.6s ease-in-out }
-  .smile { opacity: 0; animation: smile 4.6s linear }
-  .glint { animation: sparkle 4.6s ease-in-out }
+  .blink { animation: look 5.6s ease-in-out infinite }
+  .smile { opacity: 0; animation: smile 5.6s linear infinite }
+  .glint { animation: sparkle 5.6s ease-in-out infinite }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
 </style>
 <defs><clipPath id="round"><rect width="1200" height="460" rx="28"/></clipPath>

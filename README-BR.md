@@ -6,9 +6,24 @@ Oi, sou o **Isaac Andrade**, Product Designer na **ilegra**. Moro em Fortaleza e
 
 Minha parte favorita de Design Engineering? Acompanhar um componente desde o primeiro rascunho no Figma até o que acontece quando alguém aperta `Tab`.
 
-[Portfólio](https://aizaki.space) · [Contato](mailto:devzac.andrade@gmail.com) · [Repositórios](https://github.com/heyIsaac?tab=repositories)
+[Portfólio ↗](https://aizaki.space) · [Fale comigo ↗](mailto:devzac.andrade@gmail.com) · [Todos os repositórios ↗](https://github.com/heyIsaac?tab=repositories)
 
-## Projetos em movimento
+## 🎮 Escolha um projeto
+
+<p align="center">
+  <a href="https://github.com/heyIsaac/Anomaly"><img width="49%" src="./assets/aizaki/anomaly-pt.svg" alt="ANOMALY · Investigue preços atípicos em compras públicas"></a>
+  <a href="https://github.com/heyIsaac/Orbita"><img width="49%" src="./assets/aizaki/orbita-pt.svg" alt="Órbita · Acompanhe seus hábitos com a Lyra"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/heyIsaac/Guia-Flui"><img width="49%" src="./assets/aizaki/flui-pt.svg" alt="Guia Flui · Compare pontos de recarga no Brasil"></a>
+  <a href="https://github.com/heyIsaac/cpp-terrain-project"><img width="49%" src="./assets/aizaki/terrain-pt.svg" alt="Terrain 3D · Transforme um desenho em paisagem"></a>
+</p>
+
+**Teste ao vivo** · [Abra o ANOMALY ↗](https://anomaly-jalau.vercel.app/) e veja como o preço de uma compra pública se compara ao de contratos semelhantes. Um valor fora do padrão é uma pista para investigar, sem presumir irregularidade.
+
+<details>
+<summary><b>Ver as quatro demonstrações animadas e o código</b></summary>
 
 <a href="https://github.com/heyIsaac/Anomaly"><img width="100%" src="./assets/aizaki/demo-anomaly.svg" alt="ANOMALY · Um preço destacado na régua de quartis de contratos semelhantes."></a>
 
@@ -33,6 +48,8 @@ Onde vale a pena carregar o carro? O app ajuda motoristas a encontrar e comparar
 **[Terrain 3D](https://github.com/heyIsaac/cpp-terrain-project)** · `C++`
 
 Como seria um traço feito à mão se virasse uma montanha? O experimento transforma desenhos 2D em terrenos 3D.
+
+</details>
 
 ## Inventário de ferramentas
 
@@ -69,8 +86,8 @@ Cada coluna é uma semana, com o domingo no topo. Nos dias sem contribuições, 
 
 Esse monitor com orelhas de gato é o Káki, mascote do laboratório. Quando saio do Figma, provavelmente estou jogando ou mexendo nas [minhas configurações do Arch Linux com Hyprland](https://github.com/heyIsaac/myDotfiles).
 
-<img width="100%" src="./assets/aizaki/kaki.svg" alt="Káki salta para pegar uma estrela e ganha olhos de coração.">
-
 </details>
+
+<img width="100%" src="./assets/aizaki/kaki.svg" alt="Káki salta para pegar uma estrela e ganha olhos de coração.">
 
 **Tem um componente divertido de desenhar e difícil de implementar?** [Me conta ↗](mailto:devzac.andrade@gmail.com)

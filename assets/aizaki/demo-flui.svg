@@ -3,14 +3,14 @@
   <style>
     @keyframes route {
       from { stroke-dashoffset: 400; }
-      to { stroke-dashoffset: 0; }
+      45%, 100% { stroke-dashoffset: 0; }
     }
     @keyframes compare {
       0%, 40% { opacity: 0; transform: translateY(16px); }
       75%, 100% { opacity: 1; transform: translateY(0); }
     }
-    .route { stroke-dasharray: 400; animation: route 2s ease-out both; }
-    .compare { animation: compare 3.5s ease-out both; }
+    .route { stroke-dasharray: 400; animation: route 3.5s ease-out infinite alternate both; }
+    .compare { animation: compare 3.5s ease-out infinite alternate both; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>

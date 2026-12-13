@@ -9,9 +9,9 @@
       0%, 30% { transform: scale(.18); opacity: .35; }
       75%, 100% { transform: scale(1); opacity: 1; }
     }
-    .voice path { transform-box: fill-box; transform-origin: center; animation: speak .6s ease-in-out 3; }
+    .voice path { transform-box: fill-box; transform-origin: center; animation: speak .6s ease-in-out infinite; }
     .voice path:nth-child(even) { animation-delay: .24s; }
-    .radar { animation: measure 3.9s cubic-bezier(.25,.75,.35,1) both; }
+    .radar { animation: measure 3.9s cubic-bezier(.25,.75,.35,1) infinite alternate both; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>

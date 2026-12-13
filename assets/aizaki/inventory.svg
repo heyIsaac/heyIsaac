@@ -3,7 +3,7 @@
   <title id="title">Figma · Storybook · TypeScript · SwiftUI</title>
   <style>
     text { font: bold 34px "Trebuchet MS", Arial, sans-serif; text-anchor: middle; fill: #fff2da; }
-    .spark { animation: shimmer 1.5s steps(4) 2; }
+    .spark { animation: shimmer 2.8s steps(4) infinite; }
     .book { animation-delay: .3s; }
     .web { animation-delay: .6s; }
     .phone { animation-delay: .9s; }

@@ -3,14 +3,14 @@
   <style>
     @keyframes sketch {
       from { stroke-dashoffset: 450; }
-      to { stroke-dashoffset: 0; }
+      45%, 100% { stroke-dashoffset: 0; }
     }
     @keyframes project {
       0%, 25% { transform: scaleY(.08); opacity: .25; }
       85%, 100% { transform: scaleY(1); opacity: 1; }
     }
-    .sketch { stroke-dasharray: 450; animation: sketch 1.6s ease-out both; }
-    .mesh { transform-origin: 740px 215px; animation: project 4.3s cubic-bezier(.22,.7,.33,1) both; }
+    .sketch { stroke-dasharray: 450; animation: sketch 4.3s ease-out infinite alternate both; }
+    .mesh { transform-origin: 740px 215px; animation: project 4.3s cubic-bezier(.22,.7,.33,1) infinite alternate both; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>

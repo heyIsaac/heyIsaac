@@ -2,21 +2,22 @@
   <title>Káki ★</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .run { animation: chase 4s steps(60) both }
-      .jump { animation: jump 4s steps(32) both }
-      .star { animation: catch 4s steps(1) both }
-      .hearts { animation: reward 4s steps(1) both }
-      .eyes { animation: catch 4s steps(1) both }
-      .spark { animation: flash 4s steps(8) both }
+      .run { animation: chase 6s steps(140) infinite both }
+      .jump { animation: jump 6s steps(32) infinite both }
+      .star { animation: catch 6s steps(1) infinite both }
+      .hearts { animation: reward 6s steps(1) infinite both }
+      .eyes { animation: catch 6s steps(1) infinite both }
+      .spark { animation: flash 6s steps(8) infinite both }
     }
     @keyframes chase {
-      0% { transform: translateX(-106px) }
+      0% { transform: translateX(-170px) }
       43% { transform: translateX(-26px) }
-      61%, 100% { transform: translateX(0) }
+      61%, 76% { transform: translateX(0) }
+      100% { transform: translateX(170px) }
     }
     @keyframes jump {
-      0%, 14%, 28%, 42%, 73%, 100% { transform: translateY(0) }
-      7%, 21%, 35% { transform: translateY(-3px) }
+      0%, 14%, 28%, 42%, 73%, 83%, 93%, 100% { transform: translateY(0) }
+      7%, 21%, 35%, 78%, 88%, 97% { transform: translateY(-3px) }
       54%, 58% { transform: translateY(-15px) }
     }
     @keyframes catch { 0% { opacity: 1 } 54%, 100% { opacity: 0 } }

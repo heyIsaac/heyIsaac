@@ -9,8 +9,8 @@
       0%, 58% { opacity: 0; }
       74%, 100% { opacity: 1; }
     }
-    .probe { animation: scan 3.8s cubic-bezier(.45,0,.15,1) both; }
-    .signal { animation: signal 3.8s ease-out both; }
+    .probe { animation: scan 3.8s cubic-bezier(.45,0,.15,1) infinite alternate both; }
+    .signal { animation: signal 3.8s ease-out infinite alternate both; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>

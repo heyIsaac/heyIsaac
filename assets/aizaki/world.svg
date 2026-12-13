@@ -2,9 +2,9 @@
 <title>heyIsaac · 2025-12-14 — 2026-12-13 · UTC</title>
 <style>
 @media (prefers-reduced-motion:no-preference){
-  .cat{animation:hop 1.3s steps(5) 2}
-  .stars{animation:twinkle 2s steps(4) 2}
-  .beam{animation:sweep 4s ease-in-out}
+  .cat{animation:hop 2.6s steps(5) infinite}
+  .stars{animation:twinkle 3s steps(4) infinite}
+  .beam{animation:sweep 4s ease-in-out infinite}
 }
 @keyframes hop{45%{transform:translateY(-10px)}}
 @keyframes twinkle{50%{opacity:.45}}
