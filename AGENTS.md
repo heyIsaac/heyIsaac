@@ -8,12 +8,12 @@ Este repositório apresenta Isaac Lima de Andrade (Isaac Andrade, Aizaki) no Git
 - `assets/aizaki/` contém a identidade visual atual. Káki é um monitor retrô com orelhas de gato. Preserve sua silhueta e trate expressões e poses como parte da identidade.
 - Dê precedência à identidade de Isaac, às decisões de projeto e às demonstrações de uso. O visual pode combinar arcade, retrofuturismo, pixel art e composição editorial. Use referências para identificar soluções, com desenho e código autorais.
 - Verifique afirmações, tecnologias e destinos nos projetos públicos. Use somente informações profissionais autorizadas. O perfil pode mencionar atuação e responsabilidades públicas sem expor telas, dados ou resultados confidenciais.
-- A direção visual está em avaliação. Consulte `docs/evolucao.md` e `docs/previas.html`. Confirme a escolha de Isaac antes de reestruturar o perfil ou substituir seus recursos visuais.
+- Isaac escolheu o Laboratório Arcade. Consulte `docs/evolucao.md` e `docs/previas.html` para o histórico das propostas. As duas versões do perfil compartilham as artes em `assets/aizaki/`.
 
 ## GitHub e acessibilidade
 
 - Use Markdown para papel profissional, conteúdo essencial, títulos, datas e links de ação. Use SVG autocontido em `<img>` para arte. Mantenha uma composição legível quando imagens ou movimento estiverem indisponíveis.
 - Planeje a leitura em telas estreitas, descrições alternativas localizadas, contraste em tema claro e escuro e alternativa estática para `prefers-reduced-motion`. Toda imagem animada deve ter um quadro significativo sem movimento.
-- Use GitHub Actions para gerar recursos versionados a partir de contribuições realmente visíveis no GitHub. Preserve o último resultado válido quando a coleta falhar. Separe geração e publicação e mantenha segredos fora dos artefatos.
+- O workflow `.github/workflows/profile-activity.yml` atualiza o jardim diariamente. Edite `scripts/activity.py` e execute `python scripts/activity.py` para regenerar `assets/aizaki/world.svg`. Sem token, o script lê o calendário público. No Actions, usa GraphQL. Preserve o último resultado válido se a coleta falhar.
 - Prefira uma fonte compartilhada para cenas e conteúdo bilíngue. Mantenha edições manuais nas fontes e gere os derivados de forma reproduzível quando essa arquitetura estiver implantada.
 - Valide links, arquivos SVG e a paridade dos READMEs. Antes de publicar, verifique o resultado no GitHub em largura estreita e larga, com temas claro e escuro e com movimento reduzido. Registre limites de verificação quando houver.

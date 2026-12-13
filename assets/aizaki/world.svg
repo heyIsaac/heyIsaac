@@ -1,0 +1,435 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 380" width="1200" height="380" role="img" shape-rendering="crispEdges">
+<title>heyIsaac · 2025-12-14 — 2026-12-13 · UTC</title>
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .cat{animation:hop 1.3s steps(5) 2}
+  .stars{animation:twinkle 2s steps(4) 2}
+  .beam{animation:sweep 4s ease-in-out}
+}
+@keyframes hop{45%{transform:translateY(-10px)}}
+@keyframes twinkle{50%{opacity:.45}}
+@keyframes sweep{50%{opacity:.08}}
+</style>
+<defs><clipPath id="frame"><rect width="1200" height="380" rx="22"/></clipPath>
+<g id="t0"><path fill="#382b65" d="M0 0h19v19H0z"/><path fill="#554387" d="M4 8h6v2h5v2H8v-2H4z"/></g>
+<g id="t1"><path fill="#d98b72" d="M0 0h19v19H0z"/><path fill="#ffd29d" d="M0 0h19v13H0z"/><path fill="#d98b72" d="M4 5h3v2H4zm8 3h3v2h-3z"/></g>
+<g id="t2"><path fill="#366a67" d="M0 0h19v19H0z"/><path fill="#58b69a" d="M0 0h19v15H0z"/><path fill="#173940" d="M3 5h5v3h3V5h5v5h-5v4H8v-4H3z"/></g>
+<g id="t3"><path fill="#488655" d="M0 0h19v19H0z"/><path fill="#bdf567" d="M0 0h19v15H0z"/><path fill="#36684b" d="M3 12V7h3V4h7v3h3v5z"/></g>
+<g id="t4"><path fill="#af436d" d="M0 0h19v19H0z"/><path fill="#ff86bb" d="M0 0h19v15H0z"/><path fill="#fff4cd" d="M7 2h5v4h4v5h-4v4H7v-4H3V6h4z"/><path fill="#942e65" d="M7 6h5v5H7z"/></g>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="380" fill="#1b1535"/>
+<path fill="#37245e" d="M0 0h1200v153H0z"/>
+<path fill="#593987" d="M0 60h1200v93H0z"/>
+<path fill="#9358ac" d="M0 92h1200v61H0z"/>
+<path fill="#e78899" d="M0 121h1200v32H0z"/>
+<path fill="#ffd28d" d="M828 29h45v6h12v7h8v10h6v11h5v31h-5v10h-6v9h-8v7h-12v5h-45v-5h-12v-7h-8v-9h-6V94h-5V63h5V52h6V42h8v-7h12z"/>
+<path fill="#ffad82" d="M797 82h107v5H797zm6 17h95v6h-95zm11 12h74v6h-74z"/>
+<g fill="#d8a6ee">
+  <path d="M135 74h26V64h12V54h28v6h12v9h25v5h32v5H135zm454 15h43V78h23v-9h36v6h15v9h22v5h20v4H589z"/>
+  <path d="M962 54h43v-7h12v-7h27v7h18v5h36v5H962z"/>
+</g>
+<g fill="#fff2d2" class="stars">
+  <path d="M78 20h5v8h8v5h-8v8h-5v-8h-8v-5h8zM539 41h4v6h6v4h-6v6h-4v-6h-6v-4h6zM1108 72h4v7h7v4h-7v7h-4v-7h-7v-4h7z"/>
+  <path d="M35 54h4v4h-4zM214 24h4v4h-4zM314 64h4v4h-4zM470 16h4v4h-4zM634 21h4v4h-4zM753 46h4v4h-4zM937 22h4v4h-4zM1160 36h4v4h-4z"/>
+</g>
+<path fill="#65408b" d="M0 139v-20h63v-11h77v12h37v-7h21v-13h33v-9h19v27h16V82h30v33h27v-11h22V87h13v17h35v24h52v-8h28v-12h36v19h54v8h85v-9h34v-12h29v-11h23v13h18v7h29v10h95v-6h92v-10h52v-12h65v-7h95v54H0z"/>
+<path fill="#281d4b" d="M0 159V93h26v-8h21v25h18v-9h32v26h17V96h24v23h30v12h28v-8h11v-17h19v16h18v8h45v-9h22v16h52v-9h38v-9h15v-6h25v14h33v12h40v-8h40v-9h46v13h60v9h95v-7h26v-5h35v8h102v-9h74v-8h63v-8h58v-6h45v-5h42v55z"/>
+<path fill="#fcca9f" d="M13 108h5v5h-5zm18-11h5v5h-5zm43 14h6v6h-6zm12 0h6v6h-6zm35-6h6v6h-6zm0 12h6v6h-6zm91-5h6v6h-6zm211 10h6v6h-6zm107 16h6v6h-6zm13 0h6v6h-6z"/>
+<g transform="translate(1018 38)">
+  <path fill="#251741" d="M0 90h68v-9h-8V46h-5V23h6v-8h-9V7H39V0H29v7H16v8H7v8h6v23H8v35H0z"/>
+  <path fill="#fff1c9" d="M17 49h34v35H17zM21 24h26v16H21z"/>
+  <path fill="#ff7a85" d="M17 60h34v13H17zm4-47h26v5H21z"/>
+  <path fill="#ffc352" d="M30 24h8v16h-8z"/>
+  <path class="beam" fill="#fff0b0" opacity=".32" d="M17 27v10l-184 31V16z"/>
+</g>
+<path fill="#121128" d="M0 160v-13h147v-5h172v-7h118v5h101v6h91v6h337v-8h69v-7h59v-6h106v29z"/>
+<path fill="#aff175" d="M0 150h147v-5h172v-7h118v5h101v6h91v4h-96v-5H432v-5H324v7H152v5H0zM966 147h69v-7h59v-6h106v5h-101v6h-59v7h-74z"/>
+<g transform="translate(326 43)">
+  <g class="cat">
+    <path fill="#19132c" d="M0 0h15v5h10v5h10v5h30v-5h10V5h10V0h15v25h5v55h-5v5H85v10H65v-5H40v5H20V85H5v-5H0z"/>
+    <path fill="#fff1cd" d="M5 5h5v5h10v5h10v5h40v-5h10v-5h10V5h5v25h5v45h-5v5H80v10H70v-5H35v5H25V80H10v-5H5z"/>
+    <path fill="#ff859e" d="M10 15h5v5h5v5H10zm70 5h5v-5h5v10H80z"/>
+    <path fill="#ffc593" d="M10 70h85v10H10z"/>
+    <path fill="#17132b" d="M20 30h65v5h5v30h-5v5H20v-5h-5V35h5z"/>
+    <path fill="#c8fb71" d="M30 45h5v-5h5v5h5v5H30zm30 0h5v-5h5v5h5v5H60zM45 55h5v5h5v-5h5v5h-5v5h-5v-5h-5z"/>
+    <path fill="#ff859e" d="M25 55h10v5H25zm45 0h10v5H70z"/>
+  </g>
+</g>
+
+<g id="calendar">
+<use xlink:href="#t1" x="18" y="171"/>
+<use xlink:href="#t1" x="18" y="193"/>
+<use xlink:href="#t1" x="18" y="215"/>
+<use xlink:href="#t0" x="18" y="237"/>
+<use xlink:href="#t0" x="18" y="259"/>
+<use xlink:href="#t0" x="18" y="281"/>
+<use xlink:href="#t0" x="18" y="303"/>
+<use xlink:href="#t0" x="40" y="171"/>
+<use xlink:href="#t0" x="40" y="193"/>
+<use xlink:href="#t0" x="40" y="215"/>
+<use xlink:href="#t0" x="40" y="237"/>
+<use xlink:href="#t0" x="40" y="259"/>
+<use xlink:href="#t0" x="40" y="281"/>
+<use xlink:href="#t0" x="40" y="303"/>
+<use xlink:href="#t0" x="62" y="171"/>
+<use xlink:href="#t0" x="62" y="193"/>
+<use xlink:href="#t0" x="62" y="215"/>
+<use xlink:href="#t0" x="62" y="237"/>
+<use xlink:href="#t0" x="62" y="259"/>
+<use xlink:href="#t0" x="62" y="281"/>
+<use xlink:href="#t0" x="62" y="303"/>
+<use xlink:href="#t0" x="84" y="171"/>
+<use xlink:href="#t0" x="84" y="193"/>
+<use xlink:href="#t0" x="84" y="215"/>
+<use xlink:href="#t0" x="84" y="237"/>
+<use xlink:href="#t1" x="84" y="259"/>
+<use xlink:href="#t0" x="84" y="281"/>
+<use xlink:href="#t0" x="84" y="303"/>
+<use xlink:href="#t0" x="106" y="171"/>
+<use xlink:href="#t1" x="106" y="193"/>
+<use xlink:href="#t1" x="106" y="215"/>
+<use xlink:href="#t1" x="106" y="237"/>
+<use xlink:href="#t1" x="106" y="259"/>
+<use xlink:href="#t1" x="106" y="281"/>
+<use xlink:href="#t1" x="106" y="303"/>
+<use xlink:href="#t1" x="128" y="171"/>
+<use xlink:href="#t1" x="128" y="193"/>
+<use xlink:href="#t1" x="128" y="215"/>
+<use xlink:href="#t1" x="128" y="237"/>
+<use xlink:href="#t1" x="128" y="259"/>
+<use xlink:href="#t0" x="128" y="281"/>
+<use xlink:href="#t1" x="128" y="303"/>
+<use xlink:href="#t0" x="150" y="171"/>
+<use xlink:href="#t1" x="150" y="193"/>
+<use xlink:href="#t1" x="150" y="215"/>
+<use xlink:href="#t1" x="150" y="237"/>
+<use xlink:href="#t1" x="150" y="259"/>
+<use xlink:href="#t1" x="150" y="281"/>
+<use xlink:href="#t1" x="150" y="303"/>
+<use xlink:href="#t1" x="172" y="171"/>
+<use xlink:href="#t1" x="172" y="193"/>
+<use xlink:href="#t1" x="172" y="215"/>
+<use xlink:href="#t1" x="172" y="237"/>
+<use xlink:href="#t1" x="172" y="259"/>
+<use xlink:href="#t1" x="172" y="281"/>
+<use xlink:href="#t0" x="172" y="303"/>
+<use xlink:href="#t0" x="194" y="171"/>
+<use xlink:href="#t0" x="194" y="193"/>
+<use xlink:href="#t1" x="194" y="215"/>
+<use xlink:href="#t0" x="194" y="237"/>
+<use xlink:href="#t0" x="194" y="259"/>
+<use xlink:href="#t1" x="194" y="281"/>
+<use xlink:href="#t0" x="194" y="303"/>
+<use xlink:href="#t1" x="216" y="171"/>
+<use xlink:href="#t1" x="216" y="193"/>
+<use xlink:href="#t1" x="216" y="215"/>
+<use xlink:href="#t1" x="216" y="237"/>
+<use xlink:href="#t1" x="216" y="259"/>
+<use xlink:href="#t0" x="216" y="281"/>
+<use xlink:href="#t1" x="216" y="303"/>
+<use xlink:href="#t1" x="238" y="171"/>
+<use xlink:href="#t0" x="238" y="193"/>
+<use xlink:href="#t1" x="238" y="215"/>
+<use xlink:href="#t1" x="238" y="237"/>
+<use xlink:href="#t0" x="238" y="259"/>
+<use xlink:href="#t1" x="238" y="281"/>
+<use xlink:href="#t1" x="238" y="303"/>
+<use xlink:href="#t1" x="260" y="171"/>
+<use xlink:href="#t1" x="260" y="193"/>
+<use xlink:href="#t0" x="260" y="215"/>
+<use xlink:href="#t1" x="260" y="237"/>
+<use xlink:href="#t1" x="260" y="259"/>
+<use xlink:href="#t1" x="260" y="281"/>
+<use xlink:href="#t2" x="260" y="303"/>
+<use xlink:href="#t2" x="282" y="171"/>
+<use xlink:href="#t1" x="282" y="193"/>
+<use xlink:href="#t1" x="282" y="215"/>
+<use xlink:href="#t0" x="282" y="237"/>
+<use xlink:href="#t1" x="282" y="259"/>
+<use xlink:href="#t3" x="282" y="281"/>
+<use xlink:href="#t0" x="282" y="303"/>
+<use xlink:href="#t1" x="304" y="171"/>
+<use xlink:href="#t2" x="304" y="193"/>
+<use xlink:href="#t2" x="304" y="215"/>
+<use xlink:href="#t4" x="304" y="237"/>
+<use xlink:href="#t4" x="304" y="259"/>
+<use xlink:href="#t1" x="304" y="281"/>
+<use xlink:href="#t1" x="304" y="303"/>
+<use xlink:href="#t1" x="326" y="171"/>
+<use xlink:href="#t2" x="326" y="193"/>
+<use xlink:href="#t1" x="326" y="215"/>
+<use xlink:href="#t1" x="326" y="237"/>
+<use xlink:href="#t1" x="326" y="259"/>
+<use xlink:href="#t1" x="326" y="281"/>
+<use xlink:href="#t0" x="326" y="303"/>
+<use xlink:href="#t1" x="348" y="171"/>
+<use xlink:href="#t1" x="348" y="193"/>
+<use xlink:href="#t1" x="348" y="215"/>
+<use xlink:href="#t1" x="348" y="237"/>
+<use xlink:href="#t1" x="348" y="259"/>
+<use xlink:href="#t1" x="348" y="281"/>
+<use xlink:href="#t0" x="348" y="303"/>
+<use xlink:href="#t0" x="370" y="171"/>
+<use xlink:href="#t0" x="370" y="193"/>
+<use xlink:href="#t1" x="370" y="215"/>
+<use xlink:href="#t0" x="370" y="237"/>
+<use xlink:href="#t1" x="370" y="259"/>
+<use xlink:href="#t0" x="370" y="281"/>
+<use xlink:href="#t0" x="370" y="303"/>
+<use xlink:href="#t0" x="392" y="171"/>
+<use xlink:href="#t0" x="392" y="193"/>
+<use xlink:href="#t0" x="392" y="215"/>
+<use xlink:href="#t0" x="392" y="237"/>
+<use xlink:href="#t1" x="392" y="259"/>
+<use xlink:href="#t0" x="392" y="281"/>
+<use xlink:href="#t0" x="392" y="303"/>
+<use xlink:href="#t0" x="414" y="171"/>
+<use xlink:href="#t0" x="414" y="193"/>
+<use xlink:href="#t0" x="414" y="215"/>
+<use xlink:href="#t1" x="414" y="237"/>
+<use xlink:href="#t0" x="414" y="259"/>
+<use xlink:href="#t0" x="414" y="281"/>
+<use xlink:href="#t0" x="414" y="303"/>
+<use xlink:href="#t0" x="436" y="171"/>
+<use xlink:href="#t0" x="436" y="193"/>
+<use xlink:href="#t1" x="436" y="215"/>
+<use xlink:href="#t1" x="436" y="237"/>
+<use xlink:href="#t1" x="436" y="259"/>
+<use xlink:href="#t0" x="436" y="281"/>
+<use xlink:href="#t0" x="436" y="303"/>
+<use xlink:href="#t0" x="458" y="171"/>
+<use xlink:href="#t1" x="458" y="193"/>
+<use xlink:href="#t1" x="458" y="215"/>
+<use xlink:href="#t1" x="458" y="237"/>
+<use xlink:href="#t1" x="458" y="259"/>
+<use xlink:href="#t0" x="458" y="281"/>
+<use xlink:href="#t0" x="458" y="303"/>
+<use xlink:href="#t0" x="480" y="171"/>
+<use xlink:href="#t1" x="480" y="193"/>
+<use xlink:href="#t0" x="480" y="215"/>
+<use xlink:href="#t1" x="480" y="237"/>
+<use xlink:href="#t0" x="480" y="259"/>
+<use xlink:href="#t0" x="480" y="281"/>
+<use xlink:href="#t0" x="480" y="303"/>
+<use xlink:href="#t0" x="502" y="171"/>
+<use xlink:href="#t0" x="502" y="193"/>
+<use xlink:href="#t1" x="502" y="215"/>
+<use xlink:href="#t0" x="502" y="237"/>
+<use xlink:href="#t1" x="502" y="259"/>
+<use xlink:href="#t0" x="502" y="281"/>
+<use xlink:href="#t0" x="502" y="303"/>
+<use xlink:href="#t0" x="524" y="171"/>
+<use xlink:href="#t1" x="524" y="193"/>
+<use xlink:href="#t0" x="524" y="215"/>
+<use xlink:href="#t1" x="524" y="237"/>
+<use xlink:href="#t0" x="524" y="259"/>
+<use xlink:href="#t0" x="524" y="281"/>
+<use xlink:href="#t0" x="524" y="303"/>
+<use xlink:href="#t0" x="546" y="171"/>
+<use xlink:href="#t0" x="546" y="193"/>
+<use xlink:href="#t1" x="546" y="215"/>
+<use xlink:href="#t1" x="546" y="237"/>
+<use xlink:href="#t0" x="546" y="259"/>
+<use xlink:href="#t1" x="546" y="281"/>
+<use xlink:href="#t0" x="546" y="303"/>
+<use xlink:href="#t0" x="568" y="171"/>
+<use xlink:href="#t1" x="568" y="193"/>
+<use xlink:href="#t1" x="568" y="215"/>
+<use xlink:href="#t1" x="568" y="237"/>
+<use xlink:href="#t1" x="568" y="259"/>
+<use xlink:href="#t0" x="568" y="281"/>
+<use xlink:href="#t0" x="568" y="303"/>
+<use xlink:href="#t0" x="590" y="171"/>
+<use xlink:href="#t0" x="590" y="193"/>
+<use xlink:href="#t0" x="590" y="215"/>
+<use xlink:href="#t0" x="590" y="237"/>
+<use xlink:href="#t0" x="590" y="259"/>
+<use xlink:href="#t1" x="590" y="281"/>
+<use xlink:href="#t0" x="590" y="303"/>
+<use xlink:href="#t0" x="612" y="171"/>
+<use xlink:href="#t1" x="612" y="193"/>
+<use xlink:href="#t0" x="612" y="215"/>
+<use xlink:href="#t0" x="612" y="237"/>
+<use xlink:href="#t0" x="612" y="259"/>
+<use xlink:href="#t0" x="612" y="281"/>
+<use xlink:href="#t0" x="612" y="303"/>
+<use xlink:href="#t0" x="634" y="171"/>
+<use xlink:href="#t0" x="634" y="193"/>
+<use xlink:href="#t0" x="634" y="215"/>
+<use xlink:href="#t0" x="634" y="237"/>
+<use xlink:href="#t0" x="634" y="259"/>
+<use xlink:href="#t0" x="634" y="281"/>
+<use xlink:href="#t0" x="634" y="303"/>
+<use xlink:href="#t0" x="656" y="171"/>
+<use xlink:href="#t0" x="656" y="193"/>
+<use xlink:href="#t0" x="656" y="215"/>
+<use xlink:href="#t0" x="656" y="237"/>
+<use xlink:href="#t0" x="656" y="259"/>
+<use xlink:href="#t0" x="656" y="281"/>
+<use xlink:href="#t0" x="656" y="303"/>
+<use xlink:href="#t1" x="678" y="171"/>
+<use xlink:href="#t1" x="678" y="193"/>
+<use xlink:href="#t0" x="678" y="215"/>
+<use xlink:href="#t0" x="678" y="237"/>
+<use xlink:href="#t0" x="678" y="259"/>
+<use xlink:href="#t0" x="678" y="281"/>
+<use xlink:href="#t0" x="678" y="303"/>
+<use xlink:href="#t1" x="700" y="171"/>
+<use xlink:href="#t0" x="700" y="193"/>
+<use xlink:href="#t0" x="700" y="215"/>
+<use xlink:href="#t0" x="700" y="237"/>
+<use xlink:href="#t0" x="700" y="259"/>
+<use xlink:href="#t0" x="700" y="281"/>
+<use xlink:href="#t0" x="700" y="303"/>
+<use xlink:href="#t0" x="722" y="171"/>
+<use xlink:href="#t0" x="722" y="193"/>
+<use xlink:href="#t0" x="722" y="215"/>
+<use xlink:href="#t0" x="722" y="237"/>
+<use xlink:href="#t0" x="722" y="259"/>
+<use xlink:href="#t1" x="722" y="281"/>
+<use xlink:href="#t1" x="722" y="303"/>
+<use xlink:href="#t0" x="744" y="171"/>
+<use xlink:href="#t0" x="744" y="193"/>
+<use xlink:href="#t1" x="744" y="215"/>
+<use xlink:href="#t0" x="744" y="237"/>
+<use xlink:href="#t0" x="744" y="259"/>
+<use xlink:href="#t0" x="744" y="281"/>
+<use xlink:href="#t0" x="744" y="303"/>
+<use xlink:href="#t0" x="766" y="171"/>
+<use xlink:href="#t1" x="766" y="193"/>
+<use xlink:href="#t0" x="766" y="215"/>
+<use xlink:href="#t1" x="766" y="237"/>
+<use xlink:href="#t1" x="766" y="259"/>
+<use xlink:href="#t1" x="766" y="281"/>
+<use xlink:href="#t0" x="766" y="303"/>
+<use xlink:href="#t0" x="788" y="171"/>
+<use xlink:href="#t1" x="788" y="193"/>
+<use xlink:href="#t1" x="788" y="215"/>
+<use xlink:href="#t0" x="788" y="237"/>
+<use xlink:href="#t0" x="788" y="259"/>
+<use xlink:href="#t0" x="788" y="281"/>
+<use xlink:href="#t0" x="788" y="303"/>
+<use xlink:href="#t1" x="810" y="171"/>
+<use xlink:href="#t1" x="810" y="193"/>
+<use xlink:href="#t1" x="810" y="215"/>
+<use xlink:href="#t1" x="810" y="237"/>
+<use xlink:href="#t1" x="810" y="259"/>
+<use xlink:href="#t1" x="810" y="281"/>
+<use xlink:href="#t0" x="810" y="303"/>
+<use xlink:href="#t0" x="832" y="171"/>
+<use xlink:href="#t1" x="832" y="193"/>
+<use xlink:href="#t1" x="832" y="215"/>
+<use xlink:href="#t1" x="832" y="237"/>
+<use xlink:href="#t1" x="832" y="259"/>
+<use xlink:href="#t1" x="832" y="281"/>
+<use xlink:href="#t1" x="832" y="303"/>
+<use xlink:href="#t0" x="854" y="171"/>
+<use xlink:href="#t1" x="854" y="193"/>
+<use xlink:href="#t0" x="854" y="215"/>
+<use xlink:href="#t1" x="854" y="237"/>
+<use xlink:href="#t0" x="854" y="259"/>
+<use xlink:href="#t0" x="854" y="281"/>
+<use xlink:href="#t0" x="854" y="303"/>
+<use xlink:href="#t0" x="876" y="171"/>
+<use xlink:href="#t0" x="876" y="193"/>
+<use xlink:href="#t0" x="876" y="215"/>
+<use xlink:href="#t0" x="876" y="237"/>
+<use xlink:href="#t0" x="876" y="259"/>
+<use xlink:href="#t0" x="876" y="281"/>
+<use xlink:href="#t0" x="876" y="303"/>
+<use xlink:href="#t0" x="898" y="171"/>
+<use xlink:href="#t0" x="898" y="193"/>
+<use xlink:href="#t1" x="898" y="215"/>
+<use xlink:href="#t0" x="898" y="237"/>
+<use xlink:href="#t1" x="898" y="259"/>
+<use xlink:href="#t0" x="898" y="281"/>
+<use xlink:href="#t0" x="898" y="303"/>
+<use xlink:href="#t0" x="920" y="171"/>
+<use xlink:href="#t0" x="920" y="193"/>
+<use xlink:href="#t0" x="920" y="215"/>
+<use xlink:href="#t0" x="920" y="237"/>
+<use xlink:href="#t0" x="920" y="259"/>
+<use xlink:href="#t0" x="920" y="281"/>
+<use xlink:href="#t0" x="920" y="303"/>
+<use xlink:href="#t0" x="942" y="171"/>
+<use xlink:href="#t0" x="942" y="193"/>
+<use xlink:href="#t0" x="942" y="215"/>
+<use xlink:href="#t1" x="942" y="237"/>
+<use xlink:href="#t0" x="942" y="259"/>
+<use xlink:href="#t0" x="942" y="281"/>
+<use xlink:href="#t1" x="942" y="303"/>
+<use xlink:href="#t0" x="964" y="171"/>
+<use xlink:href="#t0" x="964" y="193"/>
+<use xlink:href="#t0" x="964" y="215"/>
+<use xlink:href="#t0" x="964" y="237"/>
+<use xlink:href="#t0" x="964" y="259"/>
+<use xlink:href="#t0" x="964" y="281"/>
+<use xlink:href="#t1" x="964" y="303"/>
+<use xlink:href="#t1" x="986" y="171"/>
+<use xlink:href="#t0" x="986" y="193"/>
+<use xlink:href="#t0" x="986" y="215"/>
+<use xlink:href="#t0" x="986" y="237"/>
+<use xlink:href="#t0" x="986" y="259"/>
+<use xlink:href="#t0" x="986" y="281"/>
+<use xlink:href="#t1" x="986" y="303"/>
+<use xlink:href="#t0" x="1008" y="171"/>
+<use xlink:href="#t0" x="1008" y="193"/>
+<use xlink:href="#t0" x="1008" y="215"/>
+<use xlink:href="#t0" x="1008" y="237"/>
+<use xlink:href="#t0" x="1008" y="259"/>
+<use xlink:href="#t0" x="1008" y="281"/>
+<use xlink:href="#t0" x="1008" y="303"/>
+<use xlink:href="#t0" x="1030" y="171"/>
+<use xlink:href="#t0" x="1030" y="193"/>
+<use xlink:href="#t0" x="1030" y="215"/>
+<use xlink:href="#t1" x="1030" y="237"/>
+<use xlink:href="#t1" x="1030" y="259"/>
+<use xlink:href="#t0" x="1030" y="281"/>
+<use xlink:href="#t0" x="1030" y="303"/>
+<use xlink:href="#t0" x="1052" y="171"/>
+<use xlink:href="#t1" x="1052" y="193"/>
+<use xlink:href="#t1" x="1052" y="215"/>
+<use xlink:href="#t0" x="1052" y="237"/>
+<use xlink:href="#t0" x="1052" y="259"/>
+<use xlink:href="#t0" x="1052" y="281"/>
+<use xlink:href="#t0" x="1052" y="303"/>
+<use xlink:href="#t0" x="1074" y="171"/>
+<use xlink:href="#t1" x="1074" y="193"/>
+<use xlink:href="#t1" x="1074" y="215"/>
+<use xlink:href="#t0" x="1074" y="237"/>
+<use xlink:href="#t0" x="1074" y="259"/>
+<use xlink:href="#t0" x="1074" y="281"/>
+<use xlink:href="#t1" x="1074" y="303"/>
+<use xlink:href="#t1" x="1096" y="171"/>
+<use xlink:href="#t1" x="1096" y="193"/>
+<use xlink:href="#t0" x="1096" y="215"/>
+<use xlink:href="#t0" x="1096" y="237"/>
+<use xlink:href="#t1" x="1096" y="259"/>
+<use xlink:href="#t0" x="1096" y="281"/>
+<use xlink:href="#t2" x="1096" y="303"/>
+<use xlink:href="#t1" x="1118" y="171"/>
+<use xlink:href="#t1" x="1118" y="193"/>
+<use xlink:href="#t1" x="1118" y="215"/>
+<use xlink:href="#t0" x="1118" y="237"/>
+<use xlink:href="#t0" x="1118" y="259"/>
+<use xlink:href="#t0" x="1118" y="281"/>
+<use xlink:href="#t1" x="1118" y="303"/>
+<use xlink:href="#t0" x="1140" y="171"/>
+<use xlink:href="#t1" x="1140" y="193"/>
+<use xlink:href="#t0" x="1140" y="215"/>
+<use xlink:href="#t0" x="1140" y="237"/>
+<use xlink:href="#t0" x="1140" y="259"/>
+<use xlink:href="#t0" x="1140" y="281"/>
+<use xlink:href="#t0" x="1140" y="303"/>
+<use xlink:href="#t0" x="1162" y="171"/>
+</g>
+<text x="20" y="358" fill="#efe4ff" font-family="monospace" font-size="21" shape-rendering="auto">2025-12-14 — 2026-12-13 UTC</text>
+<path stroke="#a98edf" stroke-width="3" d="M998 350h16m159 0h16m-8-8v16"/>
+
+<use xlink:href="#t0" x="1028" y="341"/>
+<use xlink:href="#t1" x="1056" y="341"/>
+<use xlink:href="#t2" x="1084" y="341"/>
+<use xlink:href="#t3" x="1112" y="341"/>
+<use xlink:href="#t4" x="1140" y="341"/>
+</g></svg>

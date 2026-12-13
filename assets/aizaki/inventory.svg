@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="960" height="264" viewBox="0 0 960 264" role="img" aria-labelledby="title">
+  <title id="title">Figma · Storybook · TypeScript · SwiftUI</title>
+  <style>
+    text { font: bold 34px "Trebuchet MS", Arial, sans-serif; text-anchor: middle; fill: #fff2da; }
+    .spark { animation: shimmer 1.5s steps(4) 2; }
+    .book { animation-delay: .3s; }
+    .web { animation-delay: .6s; }
+    .phone { animation-delay: .9s; }
+    @keyframes shimmer { 0%, 100% { opacity: 1 } 50% { opacity: .15 } }
+    @media (prefers-reduced-motion: reduce) { .spark { animation: none; } }
+  </style>
+  <defs>
+    <pattern id="quilt" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 16 16 0l16 16-16 16Z" fill="#fff2da" opacity=".035"/>
+      <path d="M14 14h4v4h-4z" fill="#fff2da" opacity=".12"/>
+    </pattern>
+    <g id="slot">
+      <path d="M16 0h176v4h8v8h8v148h-8v8h-8v4H16v-4H8v-8H0V12h8V4h8Z" fill="currentColor"/>
+      <path d="M16 4h176v4h8v8h4v140h-8v8H12v-8H4V16h4V8h8Z" fill="#171027"/>
+      <path d="M16 12h176v8h4v128h-4v8H16v-8h-4V20h4Z" fill="currentColor" opacity=".13"/>
+      <path d="M16 12h176v8h4v128h-4v8H16v-8h-4V20h4Z" fill="url(#quilt)"/>
+      <path d="M8 16h8V8h24v4H20v8h-8v20H8ZM200 132v20h-8v8h-24v-4h20v-8h8v-16Z" fill="#fff2da"/>
+      <path d="M56 136h96v4h12v4h-12v4H56v-4H44v-4h12Z" fill="#171027"/>
+    </g>
+    <path id="star" d="M-4-16h8v12h12v8H4v12h-8V4h-12v-8h12Z" fill="currentColor"/>
+  </defs>
+  <rect width="960" height="264" rx="24" fill="#211737"/>
+  <g shape-rendering="crispEdges">
+    <!-- Fountain pen and ink -->
+    <g transform="translate(28 22)" color="#ff956e">
+      <use xlink:href="#slot"/>
+      <g transform="translate(36 12) scale(4)">
+        <path fill="#170f26" d="M2 30v-6h2v-6h3v-2h3v-3h2v-2h3V8h3V5h3V2h3V0h5v2h2v2h2v5h-2v3h-3v3h-3v3h-3v3h-3v3h-3v2h-2v2H9v2H5v2H0v-2Z"/>
+        <path fill="#f69373" d="M12 15h2v-2h3v-3h3V7h3V4h2V2h3v2h2v2h1v3h-2v2h-3v3h-3v3h-3v3h-3v-2h-3v-2h-2Z"/>
+        <path fill="#b44569" d="M17 18h2v-3h3v-3h3V9h3V6h3v3h-2v2h-3v3h-3v3h-3v3h-3Z"/>
+        <path fill="#ffebcd" d="M14 14h2v-2h3V9h3V6h2V4h2v3h-2v2h-2v2h-3v3h-3v2h-2Z"/>
+        <path fill="#ffc850" d="M4 28v-5h2v-4h3v-2h3v2h3v3h1v2h-3v2H8v2Z"/>
+        <path fill="#ffefab" d="M4 26v-3h2v-4h3v-2h2v3H8v3H6v3Z"/>
+        <path fill="#371732" d="M3 28h2v-2h2v-2h2v-3h3v3h-2v1H8v2H6v2H3Z"/>
+        <path fill="#ffd96e" d="M11 14h2v2h2v2h2v2h2v2h-3v-2h-2v-2h-2v-2h-1Z"/>
+        <path fill="#ff906c" d="M22 28h2v-3h2v3h2v3h-6Z"/>
+      </g>
+      <g class="spark"><use xlink:href="#star" x="52" y="46"/><use xlink:href="#star" transform="translate(168 112) scale(.5)"/></g>
+    </g>
+    <!-- Bound component manual -->
+    <g transform="translate(260 22)" color="#ff91ce">
+      <use xlink:href="#slot"/>
+      <g transform="translate(40 16) scale(4)">
+        <path fill="#170f26" d="M2 4h2V2h4V0h21v2h1v27h-2v2h-3v3h-5v-3H5v-1H2Z"/>
+        <path fill="#a3478e" d="M4 5h2V3h3V2h18v22H7v2H4Z"/>
+        <path fill="#ff91ce" d="M9 2h18v20H9Z"/>
+        <path fill="#d666a8" d="M9 19h15V5h3v17H9ZM4 5h2v18H4Z"/>
+        <path fill="#fff2da" d="M5 26h2v-2h20v2h-1v2H6v-1H5ZM9 3h16v1H9Z"/>
+        <path fill="#f7bf89" d="M9 26h15v1H9Z"/>
+        <path fill="#c4ff71" d="M20 25h4v7h-1v-1h-2v1h-1Z"/>
+        <path fill="#341e46" d="M13 9h2V7h2V5h2v2h2v2h2v6h-2v2h-2v2h-2v-2h-2v-2h-2Z"/>
+        <path fill="#fff0b2" d="M17 8h2v3h2v2h-2v3h-2v-3h-2v-2h2ZM4 8h3v2H4Zm0 10h3v2H4Z"/>
+      </g>
+      <g class="spark book"><use xlink:href="#star" x="164" y="48"/><use xlink:href="#star" transform="translate(36 102) scale(.5)"/></g>
+    </g>
+    <!-- Portable terminal -->
+    <g transform="translate(492 22)" color="#78dfff">
+      <use xlink:href="#slot"/>
+      <g transform="translate(32 24) scale(4)">
+        <path fill="#170f26" d="M3 3h2V1h26v2h2v19h2v3h1v4h-2v2H2v-2H0v-4h1v-3h2Z"/>
+        <path fill="#78dfff" d="M5 4h2V3h23v1h1v18H5Z"/>
+        <path fill="#477bc5" d="M29 4h2v18H5v-2h24Z"/>
+        <path fill="#fff2da" d="M7 3h18v1H7ZM5 5h1v11H5Z"/>
+        <path fill="#1c1838" d="M7 6h21v13H7Z"/>
+        <path fill="#c4ff71" d="M10 9h2v2h2v2h-2v2h-2v-2h2v-2h-2Zm6 5h5v2h-5Z"/>
+        <path fill="#a6f0ff" d="M4 23h28v2h2v2H2v-2h2Z"/>
+        <path fill="#4874b0" d="M2 27h32v2H2ZM7 24h4v1H7Zm6 0h4v1h-4Zm6 0h4v1h-4Zm6 0h4v1h-4Z"/>
+        <path fill="#fff2da" d="M14 26h8v2h-8Z"/>
+      </g>
+      <g class="spark web"><use xlink:href="#star" transform="translate(44 36) scale(.75)"/><use xlink:href="#star" transform="translate(176 86) scale(.5)"/></g>
+    </g>
+    <!-- Pocket console -->
+    <g transform="translate(724 22)" color="#cbff71">
+      <use xlink:href="#slot"/>
+      <g transform="translate(56 12) scale(4)">
+        <path fill="#170f26" d="M2 3h2V1h16v2h2v25h-2v3h-3v2H4v-2H2Z"/>
+        <path fill="#93be67" d="M4 4h2V3h13v2h1v22h-2v2h-2v2H4Z"/>
+        <path fill="#dbff88" d="M4 4h2V3h12v23h-2v2H4Z"/>
+        <path fill="#fff4cf" d="M5 4h12v1H6v18H5Z"/>
+        <path fill="#241936" d="M6 6h12v12H6ZM8 20h2v2h2v2h-2v2H8v-2H6v-2h2Z"/>
+        <path fill="#6643ad" d="M7 7h10v10H7Z"/>
+        <path fill="#ff91ce" d="M8 10h1V9h2v1h2V9h2v1h1v2h-1v1h-1v1h-1v1h-2v-1h-1v-1H9v-1H8Zm6 12h2v2h-2Zm2-2h2v2h-2Z"/>
+        <path fill="#fff2da" d="M9 10h1v1H9Z"/>
+      </g>
+      <g class="spark phone"><use xlink:href="#star" transform="translate(48 92) scale(.75)"/><use xlink:href="#star" transform="translate(164 44) scale(.75)"/></g>
+    </g>
+  </g>
+  <text x="132" y="238">Figma</text>
+  <text x="364" y="238">Storybook</text>
+  <text x="596" y="238">TypeScript</text>
+  <text x="828" y="238">SwiftUI</text>
+</svg>
