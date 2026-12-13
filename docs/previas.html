@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Direções criativas · AIZAKI Creative Lab</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #16171a; color: #f6f3ec; }
+    body { margin: auto; max-width: 1200px; padding: clamp(16px, 4vw, 56px); }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid #e48d55; outline-offset: 4px; }
+    a:hover { text-decoration-thickness: .16em; }
+    h1, h2, h3, p, ol { margin: 0; }
+    p { text-wrap: pretty; }
+    .mast { border-top: 1px solid #646263; padding: 20px 0 28px; }
+    .mono { font: 700 .78rem/1.5 ui-monospace, Consolas, monospace; letter-spacing: .09em; text-transform: uppercase; }
+    .mast h1 { font-size: clamp(2.55rem, 7vw, 6rem); line-height: 1; letter-spacing: -.04em; margin-bottom: 16px; }
+    .mast p:last-child { max-width: 48ch; color: #d4cec6; line-height: 1.55; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px; }
+    nav a { padding: 11px 14px; border: 1px solid #646263; text-decoration: none; }
+    nav a:hover { background: #383739; }
+    #pause { accent-color: #cfb3ff; width: 16px; height: 16px; vertical-align: middle; margin: 0 6px 0 0; }
+    #pause:checked ~ main *, .awaiting-motion, .awaiting-motion * { animation-play-state: paused !important; }
+    main { display: grid; gap: clamp(42px, 7vw, 96px); margin-top: 30px; }
+    section { scroll-margin-top: 18px; }
+    .section-label { display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 14px; margin-bottom: 11px; }
+    .section-label h2 { font-size: clamp(1.4rem, 3vw, 2.15rem); letter-spacing: -.045em; }
+    .section-label p { font-size: .92rem; color: #d4cec6; }
+    .plate { overflow: hidden; }
+    .sprite-bank { position: absolute; width: 0; height: 0; overflow: hidden; }
+    .kaki { display: block; width: 100%; overflow: visible; color: #ffefcf; }
+    .kaki .gaze { transform-origin: center; transform-box: fill-box; animation: blink 3.8s ease-in-out 1; }
+    .kaki.drift { animation: drift 3.4s ease-in-out 1; }
+    @keyframes blink { 58%, 70% { transform: scaleY(1); } 64% { transform: scaleY(.12); } }
+    @keyframes drift { 55% { transform: translateY(-8px); } }
+    .arcade { padding: 10px; background: #251743; color: #fff2da; border: 2px solid #a894e4; }
+    .arcade .hero { display: grid; grid-template-columns: 1fr .65fr; align-items: center; gap: 12px; padding: 24px; background: #171027; }
+    .arcade .hero h3 { font-size: clamp(2.5rem, 7.4vw, 7rem); line-height: .84; letter-spacing: -.071em; text-transform: uppercase; }
+    .arcade .hero h3 span { display: block; color: #c6adff; }
+    .arcade .hero p { margin-top: 15px; line-height: 1.45; }
+    .arcade .hero-art { display: grid; place-items: center; padding: 8px; border: 1px solid #68558e; background: #201636; aspect-ratio: 1.25; }
+    .arcade .hero-art svg { width: 64%; }
+    .lab-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 10px; padding-top: 10px; }
+    .lab-grid > div { min-width: 0; padding: 18px; border: 1px solid #68558e; background: #251743; }
+    .lab-grid h3 { margin: 0 0 12px; }
+    .lab-grid p { font-size: .9rem; line-height: 1.45; }
+    .stat-demo { margin: 12px 0 5px; width: 100%; display: block; height: auto; }
+    .stat-demo .point { animation: compare 3.2s ease-in-out 1 both; }
+    @keyframes compare { 0%, 18% { transform: translateX(-67px); opacity: .5; } 70% { transform: translateX(0); } }
+    .inventory { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; padding: 0; }
+    .inventory li { min-width: 0; overflow-wrap: anywhere; border: 1px solid #8068b1; background: #301e51; padding: 12px; font-size: .85rem; }
+    .inventory li svg { display: block; width: 16px; height: 16px; margin-bottom: 5px; fill: none; stroke: #d0ff77; stroke-width: 1.5; }
+    .world-map { display: block; width: 100%; height: auto; margin: 4px 0 8px; background: #171027; }
+    .tile-key { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin: 0 0 8px; font-size: .75rem; }
+    .tile-key span { display: inline-grid; place-items: center; width: 18px; height: 18px; color: #171027; font: bold .85rem/1 monospace; }
+    .tile-key span:nth-child(1) { background: #68558e; color: #fff2da; }
+    .tile-key span:nth-child(2) { background: #9a7dcc; }
+    .tile-key span:nth-child(3) { background: #c6adff; }
+    .tile-key span:nth-child(4) { background: #a8d98b; }
+    .tile-key span:nth-child(5) { background: #d0ff77; }
+    .arcade .route { list-style: none; padding: 0; display: grid; gap: 8px; font-size: .88rem; }
+    .arcade .route li { border-left: 2px solid #bd9dff; padding-left: 10px; }
+    .arcade .route li span { color: #d0ff77; margin-right: 6px; }
+    .atlas { background: #e4ddad; color: #20291d; padding: 22px; }
+    .atlas-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding-bottom: 14px; border-bottom: 2px solid; }
+    .atlas h3 { font-family: Georgia, serif; font-weight: 400; font-size: clamp(3.6rem, 11vw, 10rem); line-height: .95; letter-spacing: -.085em; margin: 11px 0 18px; }
+    .atlas-art { background: #253123; display: block; width: 100%; height: auto; margin-bottom: 17px; }
+    .atlas .stops { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px 12px; list-style: none; padding: 0; }
+    .atlas .stops li { border-top: 2px solid; padding-top: 10px; }
+    .atlas .stops b { display: block; font-size: .98rem; line-height: 1.25; }
+    .atlas p { margin-top: 16px; line-height: 1.4; }
+    .field-avatar { animation: advance 4s ease-out 1; }
+    @keyframes advance { from { transform: translateX(-24px); } to { transform: translateX(0); } }
+    .archive { padding: 12px; background: #f4eee5; color: #211e1d; }
+    .archive header { background: #a12f25; color: #fff6eb; padding: 14px 16px; }
+    .archive .spread { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 18px; }
+    .archive h3 { font: 400 clamp(3.1rem, 8vw, 7rem)/.83 Georgia, serif; letter-spacing: -.075em; margin: 13px 0 20px; }
+    .archive p { line-height: 1.45; }
+    .archive aside { border-left: 1px solid #9d9085; padding-left: clamp(16px, 4vw, 42px); }
+    .archive .diagram { display: block; width: 100%; height: auto; margin: 14px 0; }
+    .archive .wire { stroke-dasharray: 600; animation: draw 2.8s ease-out 1; }
+    @keyframes draw { from { stroke-dashoffset: 600; } to { stroke-dashoffset: 0; } }
+    .archive .foot { display: flex; align-items: center; gap: 15px; border-top: 1px solid #9d9085; padding: 12px clamp(16px, 4vw, 42px); }
+    .archive .foot svg { width: 48px; flex: none; color: #e7ac63; }
+    @media (min-width: 720px) {
+      .arcade .hero, .atlas { padding: 40px; }
+      .lab-grid > div { padding: 28px; }
+      .archive .spread { gap: 36px; padding: 30px; }
+    }
+    @media (max-width: 570px) {
+      .arcade .hero { grid-template-columns: minmax(0, 1fr) minmax(68px, .48fr); padding: 16px; }
+      .arcade .hero h3 { font-size: clamp(1.95rem, 8vw, 3rem); }
+      .arcade .hero-art { aspect-ratio: 1; }
+      .arcade .hero-art svg { width: 80%; }
+      .lab-grid, .archive .spread { grid-template-columns: 1fr; }
+      .atlas .stops { grid-template-columns: 1fr 1fr; }
+      .archive aside { padding: 14px 0 0; border-left: 0; border-top: 1px solid #9d9085; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
+  </style>
+</head>
+<body>
+  <svg class="sprite-bank" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="crt" viewBox="0 0 160 128">
+        <path d="M22 44 19 11Q19 5 26 8l32 19h47l30-19q7-3 7 5l-4 33 10 48q1 15-14 20H27Q11 110 12 95Z" fill="currentColor" stroke="#151020" stroke-width="6" stroke-linejoin="round"/>
+        <path d="m28 19 23 13-22 7Zm104 0-21 13 20 7Z" fill="#f17a82"/>
+        <rect x="26" y="45" width="108" height="52" rx="13" fill="#171428"/>
+        <rect x="26" y="45" width="108" height="52" rx="13" fill="url(#crt-lines)"/>
+        <path d="M35 53h54M35 57h42" stroke="#38324a" stroke-width="2"/>
+        <path d="M65 115h29l7 10H58Z" fill="currentColor" stroke="#151020" stroke-width="5"/>
+        <circle cx="122" cy="106" r="3" fill="#645079"/>
+      </symbol>
+      <pattern id="crt-lines" width="4" height="4" patternUnits="userSpaceOnUse">
+        <path d="M0 3.5h4" stroke="#ba9ee6" stroke-opacity=".11"/>
+      </pattern>
+      <pattern id="pixel-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+        <path d="M16 0H0v16" fill="none" stroke="#564379" stroke-width="1"/>
+      </pattern>
+    </defs>
+  </svg>
+  <header class="mast">
+    <h1>AIZAKI Creative Lab</h1>
+    <p>Três direções visuais para o GitHub de Isaac Andrade. Os gráficos usam dados ilustrativos.</p>
+  </header>
+  <nav aria-label="Direções criativas">
+    <a href="#arcade">A · Laboratório Arcade</a>
+    <a href="#atlas">B · Atlas do Káki</a>
+    <a href="#arquivo">C · Arquivo de Protótipos</a>
+  </nav>
+  <input type="checkbox" id="pause"><label for="pause">Pausar animações</label>
+  <main>
+    <section id="arcade" aria-labelledby="arcade-name">
+      <div class="section-label"><h2 id="arcade-name">A · Laboratório Arcade</h2><p>Direção recomendada</p></div>
+      <div class="plate arcade">
+        <div class="hero">
+          <div><h3>Aizaki<span>Creative Lab</span></h3><p>Isaac Andrade · Product Designer &amp; Design Engineer</p></div>
+          <div class="hero-art">
+            <svg class="kaki drift" viewBox="0 0 160 128" role="img" aria-label="Káki, monitor retrô com orelhas de gato, sorri e pisca">
+              <use href="#crt"/><path class="gaze" d="M48 74q0-9 8-9t8 9m32 0q0-9 8-9t8 9" fill="none" stroke="#d0ff77" stroke-width="5" stroke-linecap="round"/>
+              <path d="M73 78q7 9 14 0" fill="none" stroke="#d0ff77" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+        <div class="lab-grid">
+          <div>
+            <h3><a href="https://github.com/heyIsaac/Anomaly">ANOMALY</a></h3>
+            <svg class="stat-demo" viewBox="0 0 300 83" role="img" aria-label="Régua ilustrativa de quartis com um ponto marcado acima do intervalo de referência">
+              <rect x="0" width="300" height="83" rx="8" fill="#161027"/>
+              <path d="M22 46h256" stroke="#7058a0" stroke-width="2"/>
+              <path d="M90 45h106" stroke="#b89cea" stroke-width="12"/>
+              <path d="M90 34v23m51-23v23m55-23v23" stroke="#fff0d7" stroke-width="2"/>
+              <g class="point"><path d="M246 25v39" stroke="#d0ff77" stroke-width="2"/><circle cx="246" cy="45" r="7" fill="#d0ff77"/></g>
+            </svg>
+            <p>Um preço em contexto. Cada ponto fora da faixa abre uma pergunta.</p>
+          </div>
+          <div>
+            <h3>Inventário</h3>
+            <ul class="inventory">
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.5" cy="6.5" r="4"/><path d="m9.5 9.5 4 4"/></svg>Pesquisa · Figma</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="12" height="12"/><path d="M2 8h12M8 2v12"/></svg>Componentes · Storybook</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m5 5-3 3 3 3m6-6 3 3-3 3M9 3 7 13"/></svg>Web · TypeScript</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="4" y="1.5" width="8" height="13" rx="1.5"/><path d="M7 12h2"/></svg>Mobile · SwiftUI</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Mundo de contribuições</h3>
+            <svg class="world-map" viewBox="0 0 320 112" role="img" aria-label="Fragmento ilustrativo do mapa pixel art com trilhas e árvores">
+              <path d="M0 0h320v112H0Z" fill="url(#pixel-grid)"/>
+              <path d="M0 64h48V48h48v16h32V48h48v16h48V48h32v16h64v48H0Z" fill="#463176"/>
+              <path d="M0 80h64V64h48v16h64V64h48v16h96v16H208V80h-16v16H96V80H80v16H0Z" fill="#b89cea"/>
+              <path d="M32 64V48h-8V32h8V16h16v16h8v16h-8v16Zm112-16V32h-8V16h24v16h-8v16Zm128 16V48h-8V32h8V16h16v16h8v16h-8v16Z" fill="#d0ff77"/>
+              <path d="M62 24h11m-5-5v11m160-3h10m-5-5v10" stroke="#fff0d7" stroke-width="2"/>
+            </svg>
+            <div class="tile-key" role="img" aria-label="Amostra da legenda com cinco níveis, de nenhuma contribuição a mais atividade">
+              <span>·</span><span>▪</span><span>▪▪</span><span>▲</span><span>◆</span> Intensidade por dia
+            </div>
+            <p>Amostra visual. No perfil, cada dia terá uma célula.</p>
+          </div>
+          <div>
+            <h3>Mapa de fases</h3>
+            <ol class="route"><li><span>2023</span> SOP-CE</li><li><span>2024–25</span> IFCE</li><li><span>2025</span> Super Brasil Telessaúde</li><li><span>2025–26</span> ilegra</li></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="atlas" aria-labelledby="atlas-name">
+      <div class="section-label"><h2 id="atlas-name">B · Atlas do Káki</h2><p>O mapa como abertura do perfil</p></div>
+      <div class="plate atlas">
+        <div class="atlas-head mono"><span>Isaac Andrade</span><span>Product Design · Design Engineering</span></div>
+        <h3>Atlas do Káki</h3>
+        <svg class="atlas-art" viewBox="0 0 720 238" role="img" aria-label="Mapa ilustrativo com ilhas, uma trilha pontilhada e quatro marcos profissionais">
+          <rect width="720" height="238" fill="#253123"/>
+          <path d="M5 206h120v-35h70v-45h105v28h83V98h111v29h78V70h78v-30h70v198H0Z" fill="#516c3e"/>
+          <path d="M0 226h146v-36h77v-27h139v15h52v-53h47v39h139v-38h64v-30h56v142H0Z" fill="#90a361"/>
+          <path d="M51 198h92v-42h110v27h113v-38h103v-23h111V84h66" fill="none" stroke="#f7dd8b" stroke-width="5" stroke-dasharray="8 9"/>
+          <g fill="#ffe49b" stroke="#253123" stroke-width="4"><circle cx="56" cy="198" r="11"/><circle cx="251" cy="156" r="11"/><circle cx="469" cy="145" r="11"/><circle cx="646" cy="84" r="11"/></g>
+          <g class="field-avatar" color="#fff0bc"><use href="#crt" x="574" y="22" width="60" height="47"/><path d="M591 49h7m9 0h7" stroke="#ffd87d" stroke-width="3"/></g>
+          <path d="M53 46h30m-15-15v30M89 84h14m-7-7v14M496 40h18m-9-9v18" stroke="#f7dd8b" stroke-width="3"/>
+        </svg>
+        <ol class="stops"><li>2023<b>SOP-CE</b></li><li>2024–25<b>IFCE</b></li><li>2025<b>Super Brasil Telessaúde</b></li><li>2025–26<b>ilegra</b></li></ol>
+        <p>O calendário desenha os biomas. As datas abaixo do mapa dão contexto à trajetória.</p>
+      </div>
+    </section>
+    <section id="arquivo" aria-labelledby="archive-name">
+      <div class="section-label"><h2 id="archive-name">C · Arquivo de Protótipos</h2><p>Os projetos como abertura do perfil</p></div>
+      <div class="plate archive">
+        <header class="mono">Caderno de Isaac Andrade · Design Engineering</header>
+        <div class="spread">
+          <div><h3>Do traço<br>ao terreno.</h3><p>Terrain 3D transforma um desenho 2D em uma paisagem tridimensional.</p></div>
+          <aside aria-label="Demonstração de Terrain 3D">
+            <p class="mono">Esboço → topografia</p>
+            <svg class="diagram" viewBox="0 0 340 155" role="img" aria-label="Um traço no papel se desdobra em curvas topográficas sobrepostas">
+              <rect x="1" y="1" width="338" height="153" fill="#ece0cf" stroke="#978779"/>
+              <path d="M49 42q31-25 52 8t58-5" stroke="#a12f25" stroke-width="3" fill="none"/>
+              <path class="wire" d="m28 111 87-43 64 9 58-42 81 56-68 31-101 15Zm0 0 114 10 108 1-71-45m-64-9 27 53 95-86m-95 86 7 16m88-102 13 87m-71-45-30 60" stroke="#a12f25" stroke-width="1.8" fill="none"/>
+            </svg>
+            <a href="https://github.com/heyIsaac/cpp-terrain-project">Ver Terrain 3D no GitHub ↗</a>
+          </aside>
+        </div>
+        <div class="foot">
+          <svg class="kaki" viewBox="0 0 160 128" aria-hidden="true"><use href="#crt"/><path d="M49 71h17m29 0h17m-32 4v9" stroke="#ffe7ad" stroke-width="5" stroke-linecap="round"/></svg>
+          <p>Káki à margem do caderno · Anotações, ferramentas e experimentos</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>
+    if ('IntersectionObserver' in window) {
+      const visibleFraction = 0.25;
+      const revealMotion = new IntersectionObserver((entries, observer) => {
+        for (const entry of entries) {
+          if (entry.intersectionRatio < visibleFraction) continue;
+          entry.target.classList.remove('awaiting-motion');
+          observer.unobserve(entry.target);
+        }
+      }, { threshold: visibleFraction });
+
+      for (const visual of document.querySelectorAll('.hero-art, .stat-demo, .atlas-art, .diagram')) {
+        visual.classList.add('awaiting-motion');
+        revealMotion.observe(visual);
+      }
+    }
+  </script>
+</body>
+</html>
