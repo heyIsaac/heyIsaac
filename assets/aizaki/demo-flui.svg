@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="324" viewBox="0 0 1080 324" role="img">
+  <title>Guia Flui</title>
+  <style>
+    @keyframes route {
+      from { stroke-dashoffset: 400; }
+      45%, 100% { stroke-dashoffset: 0; }
+    }
+    @keyframes compare {
+      0%, 40% { opacity: 0; transform: translateY(16px); }
+      75%, 100% { opacity: 1; transform: translateY(0); }
+    }
+    .route { stroke-dasharray: 400; animation: route 3.5s ease-out infinite alternate both; }
+    .compare { animation: compare 3.5s ease-out infinite alternate both; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="panel"><rect width="1080" height="324" rx="26"/></clipPath>
+    <pattern id="streets" width="140" height="108" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <rect width="140" height="108" fill="#114340"/>
+      <path d="M0 0h140v108H0zM80 0v108M0 54h80" stroke="#28615a" stroke-width="7" fill="none"/>
+      <path d="M18 14h36v21H18zM95 39h27v48H95z" fill="#1d5548"/>
+    </pattern>
+    <path id="pin" d="M0 0C-5-6-36-36-36-57a36 36 0 0 1 72 0C36-36 5-6 0 0Z" stroke="#082f30" stroke-width="5"/>
+    <path id="bolt" d="M3-23-15 3H-3l-3 20L15-5H2Z"/>
+    <path id="a" d="M-10 12-2-12h4l8 24M-7 4H7"/>
+    <path id="b" d="M-8 0H3a6 6 0 0 0 0-12H-8v24H4A6 6 0 0 0 4 0Z"/>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="1080" height="324" fill="url(#streets)"/>
+    <path d="M390-14 485 105H677l77 74v150M582-10v133l-89 92v120M388 282l131-41h176l125-133h270" fill="none" stroke="#477a70" stroke-width="13"/>
+    <path d="M-8 0h350q51 0 51 51v222q0 51-51 51H-8Z" fill="#bff774"/>
+    <g transform="translate(57 72)" fill="none" stroke="#083638" stroke-linejoin="round" stroke-linecap="round" stroke-width="10">
+      <path d="M44 9A24 24 0 1 0 47 38V28H30M67 16v20a15 15 0 0 0 30 0V16m0 20v15M117 16v35m0-54v1"/>
+      <circle cx="153" cy="34" r="17"/><path d="M170 16v35"/>
+    </g>
+    <g transform="translate(59 157)" fill="none" stroke="#083638" stroke-width="17" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 93V0h60M0 43h46M87 0v93M120 32v35a26 26 0 0 0 52 0V32m0 35v26M205 32v61m0-92v1"/>
+    </g>
+    <g transform="translate(312 100)">
+      <circle r="37" fill="#083638"/><use href="#bolt" fill="#bff774"/>
+    </g>
+    <path class="route" d="M493 234h78l82-82h62" stroke="#fff7d5" fill="none" stroke-linejoin="round" stroke-width="7"/>
+    <g transform="translate(493 234)">
+      <use href="#pin" fill="#bff774"/>
+      <use href="#a" y="-57" fill="none" stroke="#083638" stroke-width="5"/>
+    </g>
+    <g transform="translate(715 152)">
+      <use href="#pin" fill="#66e3da"/>
+      <use href="#b" y="-57" fill="none" stroke="#083638" stroke-width="5"/>
+    </g>
+    <g class="compare">
+      <rect x="804" y="47" width="229" height="230" rx="24" fill="#062d30" stroke="#639489" stroke-width="3"/>
+      <path d="M919 70v186M822 132h193" stroke="#477a70" stroke-width="2"/>
+      <circle cx="861" cy="94" r="24" fill="#bff774"/>
+      <circle cx="976" cy="94" r="24" fill="#66e3da"/>
+      <g stroke="#083638" stroke-width="5" fill="none">
+        <use href="#a" x="861" y="94"/><use href="#b" x="976" y="94"/>
+      </g>
+      <g fill="#bff774">
+        <use href="#bolt" x="861" y="172"/>
+        <path d="M830 212h16v29h-16zm23 0h16v29h-16zm23 0h16v29h-16z"/>
+      </g>
+      <g fill="#66e3da">
+        <use href="#bolt" x="976" y="172"/>
+        <path d="M945 212h16v29h-16zm23 0h16v29h-16z"/>
+        <rect x="991" y="212" width="16" height="29" opacity=".23"/>
+      </g>
+    </g>
+  </g>
+</svg>

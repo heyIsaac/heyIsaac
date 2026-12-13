@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="960" height="344" viewBox="0 0 960 344" role="img" aria-labelledby="title">
+  <title id="title">2023 · SOP-CE / 2024–25 · IFCE / 2025 · Super Brasil Telessaúde / 2025–26 · ilegra</title>
+  <style>
+    text { font: bold 32px "Trebuchet MS", Arial, sans-serif; text-anchor: middle; fill: #fff2da; }
+    .years text { font: bold 32px Consolas, monospace; fill: #ceff78; }
+    .hop { animation: hop 2.4s steps(5) infinite; }
+    @keyframes hop { 0%, 50%, 100% { transform: translateY(0); } 25% { transform: translateY(-3px); } }
+    @media (prefers-reduced-motion: reduce) { .hop { animation: none; } }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="960" height="344" rx="24"/></clipPath>
+    <path id="star" d="M-2-8h4v6h6v4H2v6h-4V2h-6v-4h6Z" fill="#fff2da"/>
+    <g id="pine">
+      <path fill="#1d1233" d="M-4 0v-16h-20v-8h8v-8h8v-4h-8v-8h8v-8h4v-12h8v12h4v8h8v8H8v4h8v8h8v8H4V0Z"/>
+      <path fill="#7c58b1" d="M-16-24h8v-8h4v-8h-4v-4h4v-8h4v20h-4v8h-4v4h-8Z"/>
+    </g>
+    <g id="stop">
+      <path d="M-20-8h8v-8h24v8h8V8h-8v8h-24V8h-8Z" fill="#160f2b"/>
+      <path d="M-12-4h4v-4H8v4h4v8H8v4H-8V4h-4Z" fill="#ceff78"/>
+      <path d="M-4-4h8v8h-8z" fill="#31214f"/>
+    </g>
+    <pattern id="stars" width="192" height="96" patternUnits="userSpaceOnUse">
+      <path fill="#ddc4ff" d="M28 28h4v4h-4Zm56 48h4v4h-4Zm76-28h4v4h-4ZM112 8h4v4h-4Z"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <g shape-rendering="crispEdges">
+      <path fill="#1c1234" d="M0 0h960v344H0Z"/>
+      <path fill="#38235c" d="M0 0h960v164H0Z"/>
+      <path fill="#583478" d="M0 60h960v100H0Z"/>
+      <path fill="#874783" d="M0 92h960v64H0Z"/>
+      <path fill="#bb6389" d="M0 116h960v36H0Z"/>
+      <path fill="url(#stars)" d="M0 0h960v132H0Z"/>
+      <use xlink:href="#star" x="56" y="56"/>
+      <use xlink:href="#star" x="260" y="32"/>
+      <use xlink:href="#star" x="552" y="48"/>
+      <use xlink:href="#star" x="744" y="32"/>
+      <path fill="#ffcc90" d="M416 60h8V48h12v-8h32v8h12v12h8v36h-8v12h-12v8h-32v-8h-12V96h-8Z"/>
+      <path fill="#ffedbf" d="M424 60h8v-8h12v-8h20v4h-16v8h-12v8h-8v16h-4Z"/>
+      <path fill="#a165a3" d="M392 84h56v4h-56Zm52 8h72v4h-72ZM192 76h68v4h-68Zm536-4h52v4h-52Z"/>
+      <!-- Layered ridge and tree line -->
+      <path fill="#55377c" d="M0 72h44v12h24v24h76v20h52v-12h24V96h28v12h24v16h104v-8h36v-8h52V96h20V84h20V72h20v16h20v16h32v12h88v-16h32V88h32v20h36v12h48V96h48V80h36V68h44v104H0Z"/>
+      <path fill="#301d50" d="M0 112h56v16h80v16h68v-12h48v-8h60v20h112v-12h36v-16h32v-8h28v12h36v20h104v-20h88v12h68v-16h64v-16h80v88H0Z"/>
+      <use xlink:href="#pine" x="24" y="148"/>
+      <use xlink:href="#pine" transform="translate(184 156) scale(.75)"/>
+      <use xlink:href="#pine" x="272" y="144"/>
+      <use xlink:href="#pine" transform="translate(404 156) scale(.75)"/>
+      <use xlink:href="#pine" x="520" y="152"/>
+      <use xlink:href="#pine" transform="translate(700 152) scale(.75)"/>
+      <use xlink:href="#pine" x="736" y="148"/>
+      <use xlink:href="#pine" x="936" y="136"/>
+      <!-- Paper archive -->
+      <g transform="translate(56 64) scale(4)">
+        <path fill="#171027" d="M0 11h2V8h3V5h3V2h3V0h6v2h3v3h3v3h3v3h2v12H0Z"/>
+        <path fill="#ff8e69" d="M2 10h3V8h3V5h3V3h2V2h2v1h2v2h3v3h3v2h3v1H2Z"/>
+        <path fill="#ffcb82" d="M3 12h22v9H3Z"/>
+        <path fill="#fff2da" d="M3 12h22v1H3ZM4 20h20v1H4Zm9-14h2v3h-2Z"/>
+        <path fill="#552b58" d="M5 14h2v5H5Zm4 0h2v5H9Zm4 0h3v7h-3Zm5 0h2v5h-2Zm4 0h2v5h-2Z"/>
+      </g>
+      <!-- Campus with a clock tower -->
+      <g transform="translate(292 40) scale(4)">
+        <path fill="#171027" d="M0 26V11h2V9h7V6h2V3h2V0h4v3h2v3h2v3h7v2h2v15Z"/>
+        <path fill="#7ee0de" d="M2 13h26v11H2ZM11 9h8v6h-8Z"/>
+        <path fill="#186582" d="M2 11h8v3H2Zm18 0h8v3h-8Zm-8-5h2V3h2v3h2v2h-6Z"/>
+        <path fill="#fff2da" d="M11 9h8v15h-8ZM4 16h2v3H4Zm3 0h2v3H7Zm14 0h2v3h-2Zm3 0h2v3h-2Z"/>
+        <path fill="#292144" d="M13 18h4v6h-4Zm0-7h4v4h-4Z"/>
+        <path fill="#ffcb82" d="M14 11h1v2h2v1h-3Z"/>
+      </g>
+      <!-- Telehealth clinic -->
+      <g transform="translate(556 56) scale(4)">
+        <path fill="#171027" d="M0 25V9h6V1h16v8h6v16Z"/>
+        <path fill="#e6c0f8" d="M2 11h24v12H2Z"/>
+        <path fill="#fff2da" d="M8 3h12v20H8Z"/>
+        <path fill="#cc4a69" d="M12 5h4v3h3v3h-3v3h-4v-3H9V8h3Z"/>
+        <path fill="#442a64" d="M4 13h2v3H4Zm0 5h2v3H4Zm18-5h2v3h-2Zm0 5h2v3h-2Zm-11-1h6v6h-6Z"/>
+        <path fill="#ff96ba" d="M10 16h8v2h-8Z"/>
+      </g>
+      <!-- Káki at the last checkpoint -->
+      <g transform="translate(788 32) scale(4)">
+        <g class="hop">
+          <path fill="#171027" d="M0 4h2V2h3v2h3v2h3v2h9V6h3V4h3V2h3v2h2v19h-2v2h-4v2h-4v-2H10v2H6v-2H2v-2H0Z"/>
+          <path fill="#fff2da" d="M2 5h2v2h3v2h3v1h11V9h3V7h3V5h2v17h-2v1H4v-1H2Z"/>
+          <path fill="#ff957c" d="M3 8h2v2h2v1H3Zm25 0h-2v2h-2v1h4Z"/>
+          <path fill="#201334" d="M5 12h21v1h1v7h-1v1H5v-1H4v-7h1Z"/>
+          <path fill="#ceff78" d="M8 16h1v-1h1v-1h2v1h1v1h-2v-1h-1v1H8Zm10 0h1v-1h1v-1h2v1h1v1h-2v-1h-1v1h-2Zm-5 1h1v1h3v-1h1v2h-5Z"/>
+        </g>
+      </g>
+      <path fill="#171027" d="M0 152h216v-12h264v12h240v-16h240v64H0Z"/>
+      <path fill="#8661c8" d="M0 152h216v-12h264v12h240v-16h240v4H724v16H476v-12H220v12H0Z"/>
+      <path d="M112 176h104v-12h264v12h240v-16h132" fill="none" stroke="#f9c575" stroke-width="6" stroke-dasharray="12 8"/>
+      <use xlink:href="#stop" x="112" y="176"/>
+      <use xlink:href="#stop" x="352" y="164"/>
+      <use xlink:href="#stop" x="612" y="176"/>
+      <use xlink:href="#stop" x="852" y="160"/>
+    </g>
+    <g class="years">
+      <text x="112" y="240">2023</text>
+      <text x="352" y="240">2024–25</text>
+      <text x="612" y="240">2025</text>
+      <text x="852" y="240">2025–26</text>
+    </g>
+    <text x="112" y="282">SOP-CE</text>
+    <text x="352" y="282">IFCE</text>
+    <text x="612" y="282">Super Brasil<tspan x="612" dy="36">Telessaúde</tspan></text>
+    <text x="852" y="282">ilegra</text>
+  </g>
+</svg>

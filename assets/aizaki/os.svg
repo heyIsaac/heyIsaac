@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="384" viewBox="0 0 384 128" role="img">
+  <title>AIZAKI OS · Káki.exe</title>
+  <style>
+    .ground { fill: #7852cf }
+    .bars { fill: #fff6db }
+    .label { fill: #19132c }
+    text { font: bold 10px monospace }
+    @media (prefers-color-scheme: dark) {
+      .ground { fill: #432979 }
+      .bars { fill: #281c42 }
+      .label { fill: #fff6db }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .pointer { animation: select 8s ease-in-out infinite }
+      .boot { animation: boot 8s steps(12) infinite }
+      .ready { animation: ready 8s steps(1) infinite }
+      .beacon { animation: pulse 1.6s steps(2) infinite }
+    }
+    @keyframes select { 0%,100% { transform: translate(0,0) } 23%,67% { transform: translate(-33px,-13px) } }
+    @keyframes boot { 0%,25% { transform: scaleX(0) } 57%,98%,100% { transform: scaleX(1) } }
+    @keyframes ready { 0% { opacity: 0 } 57% { opacity: 1 } }
+    @keyframes pulse { 50% { opacity: .5 } }
+  </style>
+  <defs>
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><path fill="#fff6db" opacity=".19" d="M1 1h1v1H1z"/></pattern>
+    <pattern id="load" width="8" height="10" patternUnits="userSpaceOnUse"><path fill="#c3ff5a" d="M0 0h6v10H0z"/></pattern>
+    <clipPath id="screen"><rect width="384" height="128" rx="5"/></clipPath>
+  </defs>
+  <g clip-path="url(#screen)">
+    <path class="ground" d="M0 0h384v128H0z"/>
+    <path fill="url(#dots)" d="M0 0h384v128H0z"/>
+    <path class="bars" d="M0 0h384v18H0z"/>
+    <path fill="#ff75bd" stroke="#19132c" stroke-width="1.5" d="M8 5h4v2h2V5h4v5h-2v2h-2v2h-2v-2h-2v-2H8z"/>
+    <text class="label" x="24" y="13">AIZAKI OS</text>
+    <text class="label" x="374" y="13" text-anchor="end">FORTALEZA / BR</text>
+    <g stroke="#19132c" stroke-width="2" stroke-linejoin="round">
+      <path fill="#ffb763" d="M18 32h14l4 5h17v21H18z"/>
+      <path fill="#ffde83" d="M18 58l3-17h35l-3 17z"/>
+      <path fill="#fff6db" d="M21 80h31v30H21z"/>
+      <path fill="#19132c" d="M25 80h19v11H25z"/>
+      <path fill="#ff75bd" d="M26 98h21v12H26z"/>
+      <path fill="#19132c" d="M99 31h263v85H99z"/>
+      <path class="bars" d="M95 27h263v85H95z"/>
+      <path fill="#19132c" d="M99 44h255v64H99z"/>
+      <path d="M336 32h5m4 0 6 6m0-6-6 6" stroke="#9872ff"/>
+    </g>
+    <text x="103" y="39" class="label">/lab/kaki.exe</text>
+    <g transform="translate(115 54)" shape-rendering="crispEdges">
+      <path fill="#ffc68e" d="M2 0h7v4h6v5h26V4h6V0h7v10h3v34H0V10h2z"/>
+      <path fill="#fff6db" d="M2 0h6v5h6v4h26V5h6V0h6v12h2v27H0V12h2z"/>
+      <path fill="#19132c" d="M7 13h40v2h3v17H4V15h3z"/>
+      <path fill="#c3ff5a" d="M13 19h4v8h-4zm23 0h4v8h-4zm-14 6h2v2h5v-2h2v3h-2v1h-5v-1h-2z"/>
+      <path fill="#ff75bd" d="M8 26h3v2H8zm34 0h3v2h-3zm0 9h5v2h-5z"/>
+    </g>
+    <text x="190" y="67" fill="#fff6db">&gt; boot --arcade</text>
+    <g transform="translate(190 76)"><rect class="boot" width="96" height="9" fill="url(#load)"/></g>
+    <text class="ready" x="190" y="100" fill="#c3ff5a">[OK]</text>
+    <path class="beacon" fill="#c3ff5a" d="M220 98h6v2h-6z"/>
+    <path class="pointer" fill="#ff75bd" stroke="#19132c" stroke-width="2" d="M75 61l2 24 6-7 7 8 5-5-8-8 9-3z"/>
+  </g>
+</svg>

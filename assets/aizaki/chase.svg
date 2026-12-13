@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 50" width="1200" height="200" role="img">
+  <title>Káki ★</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .run { animation: chase 6s steps(140) infinite both }
+      .jump { animation: jump 6s steps(32) infinite both }
+      .star { animation: catch 6s steps(1) infinite both }
+      .hearts { animation: reward 6s steps(1) infinite both }
+      .eyes { animation: catch 6s steps(1) infinite both }
+      .spark { animation: flash 6s steps(8) infinite both }
+    }
+    @keyframes chase {
+      0% { transform: translateX(-170px) }
+      43% { transform: translateX(-26px) }
+      61%, 76% { transform: translateX(0) }
+      100% { transform: translateX(170px) }
+    }
+    @keyframes jump {
+      0%, 14%, 28%, 42%, 73%, 83%, 93%, 100% { transform: translateY(0) }
+      7%, 21%, 35%, 78%, 88%, 97% { transform: translateY(-3px) }
+      54%, 58% { transform: translateY(-15px) }
+    }
+    @keyframes catch { 0% { opacity: 1 } 54%, 100% { opacity: 0 } }
+    @keyframes reward { 0% { opacity: 0 } 54%, 100% { opacity: 1 } }
+    @keyframes flash { 0%, 53% { opacity: 0 } 55% { opacity: 1 } 76%, 100% { opacity: 0 } }
+  </style>
+  <defs>
+    <pattern id="city" width="76" height="25" patternUnits="userSpaceOnUse">
+      <path fill="#493580" d="M0 25V7h7V3h2v4h3v8h4V9h10v4h8V5h8v7h3V1h12v12h5V8h10v9h4v8Z"/>
+      <path fill="#9978de" d="M3 10h2v2H3zm4 4h2v2H7zm12-2h4v1h-4zm17-4h2v2h-2zm12-4h2v2h-2zm4 0h2v2h-2zm-4 4h2v2h-2zm17 3h4v2h-4Z"/>
+    </pattern>
+    <pattern id="floor" width="12" height="8" patternUnits="userSpaceOnUse">
+      <path fill="#9a7ae7" d="M0 0h12v8H0Z"/>
+      <path fill="#6747b8" d="M0 0h2v3h3v2h7v3H0Z"/>
+      <path fill="#c7a9ff" d="M3 0h7v1H3Z"/>
+    </pattern>
+    <path id="heart" fill="#ff75bd" d="M0 1h1V0h1v1h1V0h1v1h1v2H4v1H3v1H2V4H1V3H0Z"/>
+    <path id="glint" fill="#fff6db" d="M0-2h1v2h2v1H1v2H0V1h-2V0h2Z"/>
+  </defs>
+  <g shape-rendering="crispEdges">
+    <path fill="#19132c" d="M0 0h300v50H0Z"/>
+    <path fill="#2d2055" d="M0 17h300v26H0Z"/>
+    <path fill="url(#city)" d="M0 25h300v25H0Z"/>
+    <path fill="#31205e" d="M0 33h30v4h28V25h14v9h42v-5h17v12h38V25h26v14h12V29h32v5h23v-7h19v10h19v7H0Z"/>
+    <path fill="#c3ff5a" d="M0 42h300v2H0Z"/>
+    <path fill="url(#floor)" d="M0 44h300v6H0Z"/>
+    <g fill="#ac98fb">
+      <path d="M10 6h1v1h-1zm21 13h1v1h-1zm29-7h1v1h-1zm32 7h1v1h-1zm28-12h1v1h-1zm77 4h1v1h-1zm35 9h1v1h-1zm34-13h1v1h-1zm26 11h1v1h-1Z"/>
+    </g>
+    <use href="#glint" x="28" y="10"/><use href="#glint" x="77" y="7"/>
+    <use href="#glint" x="106" y="23"/><use href="#glint" x="184" y="16"/>
+    <use href="#glint" x="220" y="6"/><use href="#glint" x="278" y="17"/>
+    <path class="star" fill="#ffdd69" d="M145 3h2v3h2v2h3v2h-3v2h-2v3h-2v-3h-2v-2h-3V8h3V6h2Z"/>
+    <g class="spark" opacity="0">
+      <use href="#glint" x="133" y="8"/><use href="#glint" x="161" y="11"/>
+      <use href="#glint" x="137" y="20"/><use href="#glint" x="163" y="20"/>
+    </g>
+    <g transform="translate(137 21)">
+      <g class="run">
+        <path d="M0 21h26v1H0Z" fill="#5f3d93"/>
+        <g class="jump">
+          <path fill="#171027" stroke="#171027" stroke-width="2" d="M2 3h1V0h3v2h2v2h10V2h2V0h3v4h1v2h2v11h-2v2h-2v2h-4v-2H8v2H4v-2H2v-2H0V6h2Z"/>
+          <path fill="#fff6db" d="M2 3h1V0h3v2h2v2h10V2h2V0h3v4h1v2h2v11h-2v2h-2v2h-4v-2H8v2H4v-2H2v-2H0V6h2Z"/>
+          <path fill="#ff9c83" d="M4 2h1v1h1v1H4zm17 0h1v2h-2V3h1zm3 4h2v11h-2v2H2v-1h20v-1h2Z"/>
+          <path fill="#19132c" d="M5 6h16v1h2v8h-2v1H5v-1H3V7h2Z"/>
+          <path class="eyes" opacity="0" fill="#c3ff5a" d="M7 9h2v4H7zm10 0h2v4h-2Z"/>
+          <g class="hearts"><use href="#heart" x="6" y="8"/><use href="#heart" x="15" y="8"/></g>
+          <path fill="#c3ff5a" d="M11 12h1v1h2v-1h1v1h-1v1h-2v-1h-1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

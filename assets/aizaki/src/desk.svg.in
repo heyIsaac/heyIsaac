@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 112" width="1536" height="448" role="img" class="$period $mood $season $snack">
+  <title>Káki · Fortaleza · $period</title>
+  <style>
+    .optional, .asleep .work, .asleep .sun, .fed .cup { display: none }
+    .night .moon, .asleep .dream, .focused .focus, .happy .joy, .awake .normal,
+    .junina .hat, .halloween .witch, .natal .santa, .birthday .party, .fed .treat { display: inline }
+    @media (prefers-reduced-motion: no-preference) {
+      .paw { animation: key $typing steps(2) infinite }
+      .right { animation-delay: -.33s }
+      .lids { transform-box: fill-box; transform-origin: center; animation: blink $blink steps(4) infinite }
+      .dream { animation: breath $breath steps(4) infinite }
+      .cursor { animation: cursor 1.2s steps(1) infinite }
+      .lights { animation: glow 4s steps(4) infinite }
+      .steam { animation: steam 2.5s steps(6) infinite }
+      .lines { animation: build 6s steps(5) infinite }
+      .asleep .paw, .asleep .lines { animation: none }
+    }
+    @keyframes key { 50% { transform: translateY(3px) } }
+    @keyframes blink { 43%,49% { transform: scaleY(1) } 46% { transform: scaleY(.14) } }
+    @keyframes breath { 50% { transform: translateY(-2px) } }
+    @keyframes steam { from { opacity: 0 } 50% { opacity: 1 } to { opacity: 0; transform: translateY(-6px) } }
+    @keyframes cursor { 50% { opacity: 0 } }
+    @keyframes glow { 50% { opacity: .4 } }
+    @keyframes build { 0%,100% { transform: translateY(0) } 65%,85% { transform: translateY(-10px) } }
+  </style>
+  <defs>
+    <path id="gem" d="M-5-2h2v-2h6v2h2v3H3v2H1v2h-2V3h-2V1h-2z" stroke="$ink"/>
+    <clipPath id="scene"><rect width="384" height="112" rx="6"/></clipPath>
+    <clipPath id="terminal"><path d="M292 26h66v29h-66z"/></clipPath>
+    <pattern id="keys" width="6" height="5" patternUnits="userSpaceOnUse">
+      <path fill="#845bba" d="M0 0h5v4H0z"/><path fill="#d6b8ff" d="M0 0h5v3H0z"/>
+    </pattern>
+    <pattern id="slats" width="22" height="6" patternUnits="userSpaceOnUse">
+      <path fill="#392455" d="M0 0h22v4H0z"/>
+    </pattern>
+    <path id="star" d="M0-2h1v2h2v1H1v2H0V1h-2V0h2z"/>
+    <path id="paw" d="M0 3h2V1h3V0h7v1h3v2h2v7h-2v2H2v-2H0z" stroke="$ink" stroke-width="2" fill="$body"/>
+    <g id="hand"><use href="#paw"/><path d="M4 9h2v3H4zm6 0h2v3h-2z" fill="$edge"/></g>
+  </defs>
+  <g clip-path="url(#scene)" shape-rendering="crispEdges">
+    <path fill="$ink" d="M0 0h384v112H0z"/>
+    <path fill="#38225a" d="M0 0h384v78H0z"/>
+    <path fill="url(#slats)" d="M0 0h384v80H0z"/>
+    <!-- Window and the light from the coast -->
+    <path fill="$ink" d="M9 4h109v61H9z"/>
+    <path fill="$sky" d="M13 8h101v51H13z"/>
+    <path fill="$horizon" d="M13 31h101v28H13z"/>
+    <path fill="$sea" d="M13 43h101v16H13z"/>
+    <path class="sun" fill="#ffdc8f" d="M32 16h10v2h3v3h2v10h-2v3h-3v2H32v-2h-3v-3h-2V21h2v-3h3z"/>
+    <path class="optional moon" fill="$cream" d="M36 14h5v2h-4v3h-2v6h2v3h3v2h6v-2h2v3h-2v2H34v-2h-3v-3h-2v-9h2v-3h5z"/>
+    <g fill="$cream" class="lights">
+      <use href="#star" x="19" y="19"/><use href="#star" x="85" y="24"/><use href="#star" x="103" y="14"/>
+      <path d="M50 12h1v1h-1zm-29 20h1v1h-1zm50-17h1v1h-1zm24 15h2v1h-2zM29 47h17v1H29zm6 4h8v1h-8z"/>
+    </g>
+    <path fill="#38225a" d="M13 58V42h8v-4h6v16h22V42h9v-6h9v10h8V35h5v-6h2v6h4v11h6V39h7v-5h8v8h7v17H13z"/>
+    <path fill="#ffaf74" d="M16 45h3v2h-3zm5 0h3v2h-3zm56-7h2v3h-2zm5 4h2v3h-2zm20-5h2v3h-2z"/>
+    <path fill="$ink" d="M60 7h4v52h-4zM6 59h115v5H6z"/>
+    <path fill="#845bba" d="M6 59h115v2H6z"/>
+    <path fill="#211532" d="M12 67h85v11H12zM126 10h23v32h-23z"/>
+    <path fill="#c098f1" d="M129 13h17v25h-17z"/>
+    <path fill="#744caa" d="M131 15h13v17h-13z"/>
+    <use href="#star" x="137" y="23" fill="#fff6db"/>
+    <!-- Shelf, books and a potted succulent -->
+    <path fill="$ink" d="M237 41h37v4h-37zM236 54h29v24h-29z"/>
+    <path fill="$violet" d="M239 19h5v22h-5zM246 24h5v17h-5z"/>
+    <path fill="$pink" d="M253 15h7v26h-7z"/>
+    <path fill="$cream" d="M239 24h5v2h-5zm14 11h7v2h-7zm12-13h4v19h-4z"/>
+    <path fill="#16988a" d="M31 52H20v-4h-3V37h5v3h4v5h5V28h5v3h3v14h3v-7h5v-3h6v9h-4v6h-9v10h-9z"/>
+    <path fill="#92ed95" d="M32 28h4v14h-4zm-14 9h4v3h4v5h-4v-3h-4zm26 1h4v-4h5v4h-5v5h-4z"/>
+    <path fill="$ink" d="M19 55h31v9h-3v14H22V64h-3z"/>
+    <path fill="#f99580" d="M21 57h27v5H21zm3 7h21v12H24z"/>
+    <path fill="#ca5676" d="M38 64h7v12h-7z"/>
+    <!-- Terminal -->
+    $gems
+    <path fill="$ink" d="M277 14h91v48h-4v4h-31v7h12v5h-43v-5h15v-7h-40z"/>
+    <path fill="#a177ec" d="M280 16h85v45h-85z"/>
+    <path fill="#604491" d="M282 18h81v41h-81z"/>
+    <path fill="$ink" d="M286 21h73v35h-73z"/>
+    <g class="work" clip-path="url(#terminal)">
+      <g class="lines">
+        <path fill="$pink" d="M292 26h13v2h-13zm7 10h17v2h-17zm0 15h12v2h-12z"/>
+        <path fill="#a98cff" d="M308 26h23v2h-23zm-9 5h12v2h-12zm6 10h24v2h-24zm-13 15h24v2h-24z"/>
+        <path fill="$phosphor" d="M314 31h19v2h-19zm5 5h31v2h-31zm-14 10h13v2h-13zm-13 15h10v2h-10z"/>
+        <path fill="$cream" class="cursor" d="M305 60h4v4h-4z"/>
+      </g>
+    </g>
+    <g class="optional dream" fill="$violet"><path d="M311 33h5v2h-5zm16 0h5v2h-5zm-10 5h2v2h6v-2h2v2h-2v2h-6v-2h-2z"/></g>
+    <path fill="$phosphor" class="lights" d="M356 58h4v2h-4z"/>
+    <!-- Desk -->
+    <path fill="#b36c88" d="M0 78h384v24H0z"/>
+    <path fill="#774573" d="M0 81h384v19H0z"/>
+    <path fill="#543262" d="M0 104h384v8H0z"/>
+    <path fill="#a15a80" d="M3 92h43v1H3zm67 5h38v1H70zm206-12h47v1h-47zm62 10h28v1h-28z"/>
+    <path fill="#432951" d="M133 80h121v19H133z"/>
+    <path fill="$ink" d="M145 82h95v15h-95z"/>
+    <path fill="url(#keys)" d="M147 84h91v11h-91z"/>
+    <path fill="$pink" d="M178 91h24v3h-24zM230 85h6v4h-6z"/>
+    <path fill="$cream" d="M254 85h10v2h2v6h-14v-6h2z"/>
+    <path fill="$ink" d="M258 85h2v4h-2z"/>
+    <!-- Mug or a visitor's biscuit -->
+    <g class="cup">
+      <path fill="$cream" d="M93 66h21v3h6v10h-6v5H93z"/>
+      <path fill="#5b3466" d="M114 72h3v4h-3zM95 67h17v2H95z"/>
+      <path fill="$pink" d="M99 73h3v2h2v-2h3v5h-2v2h-4v-2h-2z"/>
+      <path class="steam" fill="#ffeacc" d="M98 63v-4h2v-4h2v5h-2v3zm7-2v-5h2v-3h2v5h-2v3z"/>
+    </g>
+    <g class="optional treat">
+      <path fill="$cream" d="M88 81h34v3H88z"/>
+      <path fill="#ffba71" d="M95 66h15v3h4v9h-4v3H95v-3h-4v-9h4z"/>
+      <path fill="#80455f" d="M97 70h3v3h-3zm8 5h3v3h-3zm2-6h3v3h-3z"/>
+      <path fill="$pink" class="dream" d="M99 55h4v2h2v-2h4v5h-2v2h-2v2h-2v-2h-2v-2h-2z"/>
+    </g>
+    <!-- Káki -->
+    <g transform="translate(152 24)">
+      <path fill="$ink" d="M0 17h4V0h8v3h6v4h6v4h32V7h6V3h6V0h8v17h4v5h3v30h-5v5H2v-5h-5V22h3z"/>
+      <path fill="$body" d="M3 19h4V3h4v3h6v4h6v4h34v-4h6V6h6V3h4v16h4v4h3v27h-5v4H5v-4H0V23h3z"/>
+      <path fill="$edge" d="M72 18h5v5h3v27h-5v4H5v-3h65v-4h3V22h-1z"/>
+      <path fill="$pink" d="M10 9h3v3h5v3h-8zm52 3h5V9h3v6h-8z"/>
+      <path fill="$ink" d="M10 19h58v3h4v21h-4v3H10v-3H6V22h4z"/>
+      <path fill="#493766" d="M12 21h15v2H14v3h-3v-3h1z"/>
+      <g fill="$phosphor" class="lids">
+        <path class="optional normal" d="M21 27h6v11h-6zm30 0h6v11h-6z"/>
+        <path class="optional focus" d="M18 28h5v2h5v3h-3v5h-5v-6h-2zm32 2h5v-2h5v4h-2v6h-5v-5h-3z"/>
+        <path class="optional joy" d="M19 35v-5h3v-3h5v3h3v5h-3v-3h-5v3zm29 0v-5h3v-3h5v3h3v5h-3v-3h-5v3z"/>
+      </g>
+      <path fill="$phosphor" class="optional dream" d="M19 33h11v3H19zm29 0h11v3H48z"/>
+      <path fill="$phosphor" d="M33 36h2v2h3v-2h2v2h3v-2h2v3h-2v1h-3v-1h-2v1h-3v-1h-2zM62 48h4v2h-4z"/>
+      <path fill="$pink" d="M14 37h4v2h-4zm46 0h4v2h-4z"/>
+      <g class="optional dream" fill="$cream">
+        <path d="M78 3h7v2h-2v2h-2v2h4v2h-7V9h2V7h2V5h-4zm9-11h9v2h-2v2h-2v2h-2v2h6v2h-9V0h1v-2h2v-2h2v-2h-5z"/>
+      </g>
+      <g class="optional hat">
+        <path fill="#ffda71" d="M20 5h7v-9h4v-3h18v3h4v9h7v4H20z"/>
+        <path fill="#de6047" d="M27 1h26v4H27z"/>
+      </g>
+      <g class="optional witch">
+        <path fill="$ink" d="M18 5h10v-9h5v-8h6v-5h13v4h-6v5h3v5h4v8h9v5H18z"/>
+        <path fill="#ff964d" d="M28 1h25v4H28z"/>
+      </g>
+      <g class="optional santa">
+        <path fill="#e64370" d="M23 6v-7h5v-6h6v-4h23v5h5v6h-7v-3h-5v4h4v5z"/>
+        <path fill="$cream" d="M20 5h37v6H20zm37-6h8v7h-8z"/>
+      </g>
+      <g class="optional party">
+        <path fill="$pink" d="M27 8V2h4v-7h4v-7h8v7h4v7h4v6z"/>
+        <use href="#star" x="39" y="-15" fill="$gold"/>
+      </g>
+    </g>
+    <g transform="translate(160 75)"><use href="#hand" class="paw"/></g>
+    <g transform="translate(205 75)"><use href="#hand" class="paw right"/></g>
+    <path fill="$ink" d="M304 88h28v8h-28zm26-5h26v7h-26z"/>
+    <path fill="$violet" d="M305 89h25v5h-25z"/>
+    <path fill="$pink" d="M332 84h22v4h-22z"/>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="324" viewBox="0 0 1080 324" role="img">
+  <title>ANOMALY</title>
+  <style>
+    @keyframes scan {
+      0%, 12% { transform: translateX(-345px); }
+      62%, 100% { transform: translateX(0); }
+    }
+    @keyframes signal {
+      0%, 58% { opacity: 0; }
+      74%, 100% { opacity: 1; }
+    }
+    .probe { animation: scan 3.8s cubic-bezier(.45,0,.15,1) infinite alternate both; }
+    .signal { animation: signal 3.8s ease-out infinite alternate both; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.6" fill="#4b4246"/>
+    </pattern>
+    <pattern id="ticks" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 0v10" stroke="#bfa68d" stroke-width="4"/>
+    </pattern>
+    <clipPath id="panel"><rect width="1080" height="324" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="1080" height="324" fill="#211c25"/>
+    <path fill="#ffad47" d="M0 0h424l43 43v238l-43 43H0Z"/>
+    <path d="M0 9h418l39 39v228l-39 39H0" fill="none" stroke="#211c25" stroke-width="3"/>
+    <g fill="none" stroke="#211c25" stroke-width="8">
+      <circle cx="85" cy="95" r="33"/>
+      <path d="m108 119 22 22M65 101h10l8-21 9 30 7-15h9"/>
+    </g>
+    <path fill="#211c25" d="M311 82h12l-17 27h-12zm22 0h12l-17 27h-12zm22 0h12l-17 27h-12zm22 0h12l-17 27h-12zm22 0h12l-17 27h-12z"/>
+    <g transform="translate(47 174)" fill="none" stroke="#211c25" stroke-width="11" stroke-linejoin="bevel">
+      <path d="M0 62 17 0h7l17 62M8 43h26M53 62V0l34 62V0"/>
+      <rect x="104" y="0" width="37" height="62" rx="17"/>
+      <path d="M158 62V0l22 39 22-39v62M214 62 231 0h7l17 62M222 43h26M267 0v62h34M304 0l20 34 20-34M324 34v28"/>
+    </g>
+    <rect x="498" y="33" width="548" height="249" fill="url(#dots)"/>
+    <g fill="none" stroke="#8e7c75" stroke-width="2">
+      <path d="M525 42h-24v24m0 189v24h24m491 0h24v-24m0-189V42h-24"/>
+      <path d="M536 190h470"/>
+    </g>
+    <path d="M545 190v-8h18v8m6 0v-15h18v15m6 0v-28h18v28m6 0v-46h18v46m6 0v-74h18v74m6 0V90h18v100m6 0V76h18v114m6 0V59h18v131m6 0V90h18v100m6 0v-84h18v84m6 0v-68h18v68m6 0v-51h18v51m6 0v-40h18v40m6 0v-20h18v20m6 0v-12h18v12m6 0v-7h18v7" fill="#70605c"/>
+    <path d="M536 226h470" stroke="#ffe6be" stroke-width="4"/>
+    <path d="M536 240h470v10H536z" fill="url(#ticks)"/>
+    <rect x="650" y="210" width="158" height="32" fill="#ffad47"/>
+    <path d="M650 201v49m158-49v49M727 199v52" stroke="#fff4db" stroke-width="6"/>
+    <g class="probe">
+      <path d="M961 102v157" stroke="#ff745f" stroke-width="3" stroke-dasharray="7 5"/>
+      <circle cx="961" cy="226" r="13" fill="#ff745f" stroke="#211c25" stroke-width="4"/>
+      <path d="M946 89h30l-15 17Z" fill="#ff745f"/>
+      <g class="signal">
+        <rect x="923" y="36" width="76" height="56" rx="12" fill="#ff745f"/>
+        <path d="M961 49v20m0 5v6" stroke="#211c25" stroke-width="7"/>
+        <circle cx="961" cy="226" r="23" fill="none" stroke="#ff745f" stroke-width="3"/>
+      </g>
+    </g>
+  </g>
+</svg>
