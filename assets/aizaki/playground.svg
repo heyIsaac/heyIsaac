@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="258" viewBox="0 0 960 258" role="img" aria-labelledby="title">
+  <title id="title">Tab → ☼ → ✓</title>
+  <style>
+    .surface { fill: #231942; animation: theme 9s infinite; }
+    .key { animation: press 9s infinite; }
+    .ring { animation: focus 9s infinite; }
+    .switch { animation: toggle 9s infinite; }
+    .track { fill: #7652dc; animation: track 9s infinite; }
+    .button { fill: #c4ff71; animation: submit 9s infinite; }
+    .arrow { opacity: 0; animation: arrow 9s infinite; }
+    .loading { opacity: 0; animation: load 9s infinite; }
+    .wheel { transform-origin: 714px 128px; animation: spin .9s linear infinite; }
+    .done { animation: done 9s infinite; }
+    @keyframes theme { 0%, 19%, 94%, 100% { fill: #231942 } 26%, 89% { fill: #fff2da } }
+    @keyframes press { 0%, 4%, 10%, 35%, 41%, 100% { transform: translateY(0) } 7%, 38% { transform: translateY(9px) } }
+    @keyframes focus { 0%, 37%, 96%, 100% { transform: translateX(0) } 42%, 89% { transform: translateX(270px) } }
+    @keyframes toggle { 0%, 19%, 94%, 100% { transform: translateX(0) } 26%, 89% { transform: translateX(94px) } }
+    @keyframes track { 0%, 19%, 94%, 100% { fill: #7652dc } 26%, 89% { fill: #ffa36c } }
+    @keyframes submit { 0%, 46%, 96%, 100% { fill: #ff91ce } 49%, 67% { fill: #ae99ff } 70%, 92% { fill: #c4ff71 } }
+    @keyframes arrow { 0%, 46%, 97%, 100% { opacity: 1 } 49%, 93% { opacity: 0 } }
+    @keyframes load { 0%, 48%, 70%, 100% { opacity: 0 } 50%, 67% { opacity: 1 } }
+    @keyframes done { 0%, 69%, 95%, 100% { opacity: 0 } 72%, 92% { opacity: 1 } }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+  <rect width="960" height="258" rx="24" fill="#19132c"/>
+  <rect x="10" y="10" width="940" height="238" rx="16" class="surface"/>
+  <g stroke="#19132c" stroke-width="7" stroke-linejoin="round">
+    <rect x="85" y="85" width="180" height="108" rx="21" fill="#8060bd"/>
+    <g class="key">
+      <rect x="85" y="73" width="180" height="108" rx="21" fill="#b897ff"/>
+      <rect x="101" y="84" width="148" height="80" rx="15" stroke="none" fill="#e0d3ff"/>
+      <text x="175" y="141" text-anchor="middle" stroke="none" fill="#19132c" font-family="monospace" font-size="48" font-weight="bold">Tab</text>
+    </g>
+    <rect class="ring" x="326" y="58" width="236" height="140" rx="40" stroke="#a17bf5" stroke-width="8" fill="none"/>
+    <rect class="track" x="344" y="76" width="200" height="104" rx="52"/>
+    <path fill="none" stroke="#19132c" stroke-width="6" stroke-linecap="round" d="M490 96v8m0 48v8m-32-32h8m48 0h8m-55-23 6 6m34 34 6 6m0-46-6 6m-34 34-6 6"/>
+    <circle cx="490" cy="128" r="14" fill="#ffe384" stroke-width="6"/>
+    <path d="M404 99a29 29 0 1 0 19 48 30 30 0 0 1-19-48Z" fill="#fff2da" stroke-width="6"/>
+    <circle class="switch" cx="397" cy="128" r="39" fill="#fff2da"/>
+    <rect x="614" y="76" width="200" height="104" rx="22" class="button"/>
+    <g fill="none" stroke-width="10" stroke-linecap="round">
+      <path d="M685 128h58m-24-24 24 24-24 24" class="arrow"/>
+      <g class="loading"><path d="M714 100a28 28 0 1 1-28 28" class="wheel"/></g>
+      <path d="m684 129 20 20 40-42" class="done"/>
+    </g>
+  </g>
+  <path d="M862 114v28m-14-14h28m-6-43v14m-7-7h14m-8 64v14m-7-7h14" stroke="#a17bf5" stroke-width="6"/>
+</svg>

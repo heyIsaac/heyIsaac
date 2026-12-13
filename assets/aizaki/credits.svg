@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="384" viewBox="0 0 384 128" role="img">
+  <title>Isaac Andrade + Káki · Fortaleza</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#352262"/><stop offset=".68" stop-color="#8762be"/><stop offset="1" stop-color="#ffad83"/>
+    </linearGradient>
+    <linearGradient id="light">
+      <stop stop-color="#fff6db" stop-opacity=".9"/><stop offset="1" stop-color="#fff6db" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="city" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#372970"/><path fill="#ffc193" d="M2 1h2v2H2zM6 5h2v2H6z"/>
+    </pattern>
+    <path id="star" d="M-1-3h2v2h2v2H1v2h-2V1h-2v-2h2z"/>
+    <clipPath id="roll"><rect x="205" y="28" width="178" height="72"/></clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #names {animation: end 13s ease-in-out infinite}
+      #flash {animation: shine 4.5s ease-in-out infinite}
+      #caret {animation: glow 1s steps(1) infinite}
+      #cat {animation: nap 3.6s steps(2) infinite}
+    }
+    @keyframes end {0%,72%,100% {transform:translateY(0)} 86% {transform:translateY(-76px)} 86.01% {transform:translateY(76px)}}
+    @keyframes shine {50% {opacity:.12}}
+    @keyframes glow {50% {opacity:0}}
+    @keyframes nap {50% {transform:translateY(2px)}}
+  </style>
+  <rect width="384" height="128" rx="8" fill="#19132c"/>
+  <g shape-rendering="crispEdges">
+    <rect x="10" y="10" width="184" height="70" fill="url(#sky)"/>
+    <path fill="#fff6db" d="M22 18h1v1h-1zM50 30h2v1h-2zM162 21h1v1h-1zM132 33h1v1h-1zM90 16h1v1h-1zM34 38h2v1h-2zM124 16h2v1h-2zM180 42h1v1h-1zM145 21h2v2h-2z"/>
+    <path fill="#fff6db" d="M171 15h5v2h-3v3h-2v6h2v2h3v1h5v-2h2v3h-3v2h-9v-2h-3v-3h-2v-7h2v-3h3z"/>
+    <path fill="#ffb7d8" opacity=".55" d="M10 46h10v-3h14v3h9v2H10zM118 41h16v-3h18v2h4v2h-38zM159 52h8v-2h15v2h12v2h-35z"/>
+    <path fill="#654fa7" d="M10 58h184v22H10z"/>
+    <path fill="#ffaedc" d="M152 59h29v1h-29zM166 62h28v1h-28zM161 65h17v1h-17zM172 68h13v1h-13zM149 71h11v1h-11zM12 63h20v1H12z"/>
+    <path fill="url(#city)" d="M10 55h8v-4h14v9h8V47h11v9h26V45h12v20h21V53h9v-5h8v11h10v6h16v9H10z"/>
+    <path fill="#19132c" d="M135 66h8v-3h6v-2h9v2h6v2h6v2h-35zM148 40h2v-2h2v-2h2v2h2v2h2v2h-10z"/>
+    <path fill="#fff6db" d="M150 42h6v10h1v9h-8v-9h1z"/>
+    <path fill="#e96199" d="M149 45h8v3h-8zM149 53h8v4h-8z"/>
+    <path id="flash" fill="url(#light)" d="M154 42l40-13v18l-40-2z"/>
+    <path fill="#201848" d="M97 10h4v63h-4zM10 73h184v7H10z"/>
+    <path fill="#60489c" d="M6 100h192v3H6zM12 103h182v4H12z"/>
+    <path fill="#9872ff" d="M6 99h192v2H6z"/>
+    <path fill="#19132c" d="M23 52h4v-3h96v3h4v36h-4v3H27v-3h-4z"/>
+    <path fill="#9872ff" d="M28 51h94v2h2v34h-2v2H28v-2h-2V53h2zM99 89h8v8h9v2H86v-2h13z"/>
+    <path fill="#251947" d="M29 54h92v31H29z"/>
+    <path fill="#ff75bd" d="M88 59h14v2H88zM94 69h11v2H94zM33 62h12v2H33zM33 69h8v2h-8z"/>
+    <path fill="#9efad6" d="M90 64h20v2H90zM104 59h8v2h-8zM33 74h15v2H33zM33 78h11v2H33z"/>
+    <path id="caret" fill="#c3ff5a" d="M94 74h4v4h-4z"/>
+    <path fill="#352262" d="M35 114V98h3v-8h6v-4h11v-5h26v5h10v4h8v8h4v16z"/>
+    <path fill="#9872ff" d="M35 104V92h4v-5h8v-3h9v3h-7v3h-8v4h-3v10zM82 84h8v3h7v4h5v9h-4v-7h-4v-3h-6v-3h-6z"/>
+    <path fill="#19132c" d="M44 60v-8h4v-6h5v-4h6v-3h16v3h7v3h5v5h4v10h2v15h-6v6h-5v4h-6v4H59v-4h-7v-5h-5v-5h-5V60z"/>
+    <path fill="#453475" d="M50 55h4v-5h5v-3h16v3h6v3H66v2H56v3h-6zM59 80h4v2h12v-2h5v3h-4v3H60z"/>
+    <path fill="#ffad83" d="M41 72V55h3v-7h4v-5h6v-4h8v-2h12v2h7v4h6v5h4v7h3v17h-5V56h-2v-6h-4v-4h-5v-3H57v3h-6v4h-3v6h-2v16z"/>
+    <path fill="#fff6db" d="M40 61h8v15h-8zM87 61h8v15h-8zM54 39h8v-2h12v2h7v2H54z"/>
+    <path fill="#ff75bd" d="M38 64h5v9h-5zM92 64h5v9h-5z"/>
+    <path fill="#110e24" d="M40 128V98h4v-5h48v5h4v30z"/>
+    <path fill="#543784" d="M40 128V98h4v-5h48v5h4v30h-3V99h-4v-3H47v3h-4v29z"/>
+    <path fill="#ff75bd" d="M66 112h4v-4h-4zM61 118h4v-4h-4zM71 118h4v-4h-4z"/>
+    <g id="cat">
+      <path fill="#19132c" d="M134 96V76h3V65h6v3h4v3h13v-3h4v-3h6v11h3v20z"/>
+      <path fill="#ffad83" d="M136 95V77h3v-9h3v3h4v2h15v-2h4v-3h3v9h3v18z"/>
+      <path fill="#fff6db" d="M136 93V78h3v-3h26v3h3v15z"/>
+      <path fill="#19132c" d="M139 79h25v12h-25z"/>
+      <path fill="#c3ff5a" d="M143 84h5v2h-5zM155 84h5v2h-5zM150 87h3v1h-3z"/>
+    </g>
+    <path fill="#fff6db" d="M136 99v-4h2v-2h7v2h2v4zM158 99v-4h2v-2h7v2h2v4z"/>
+    <use href="#star" x="229" y="23" fill="#ff75bd"/><use href="#star" x="353" y="105" fill="#c3ff5a"/>
+  </g>
+  <g clip-path="url(#roll)" text-anchor="middle" font-family="monospace" font-weight="bold">
+    <g id="names">
+      <text x="294" y="52" fill="#fff6db" font-size="17">Isaac Andrade</text>
+      <text x="294" y="70" fill="#ff75bd" font-size="13">+</text>
+      <text x="294" y="92" fill="#c3ff5a" font-size="18">Káki</text>
+    </g>
+  </g>
+</svg>

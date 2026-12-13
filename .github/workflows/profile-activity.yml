@@ -1,8 +1,9 @@
-name: Refresh the pixel coast
+name: Refresh Fortaleza and Káki
 
 on:
   schedule:
-    - cron: '23 4 * * *'
+    # 05:23, 11:23, 17:23 and 23:23 in Fortaleza (UTC−03:00).
+    - cron: '23 2,8,14,20 * * *'
   workflow_dispatch:
 
 permissions:
@@ -14,19 +15,26 @@ concurrency:
 
 jobs:
   render:
+    permissions:
+      contents: read
+      issues: read
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - run: python3 scripts/activity.py
+      - run: |
+          python3 scripts/activity.py
+          python3 scripts/companion.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - uses: actions/upload-artifact@v7
         with:
           name: coast
-          path: assets/aizaki/world.svg
+          path: |
+            assets/aizaki/world.svg
+            assets/aizaki/kaki.svg
           if-no-files-found: error
           retention-days: 1
 
@@ -45,9 +53,9 @@ jobs:
           path: assets/aizaki
       - name: Commit only changed artwork
         run: |
-          git add assets/aizaki/world.svg
+          git add assets/aizaki/world.svg assets/aizaki/kaki.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh contribution coast'
+          git commit -m 'Refresh Fortaleza and Káki'
           git push origin HEAD:"$GITHUB_REF"

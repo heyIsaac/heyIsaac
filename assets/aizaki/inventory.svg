@@ -1,12 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-     width="960" height="264" viewBox="0 0 960 264" role="img" aria-labelledby="title">
-  <title id="title">Figma · Storybook · TypeScript · SwiftUI</title>
+     width="960" height="512" viewBox="0 0 960 512" role="img" aria-labelledby="title">
+  <title id="title">Figma · Storybook · TypeScript · SwiftUI · WCAG · UX Research · Software · Linux</title>
   <style>
     text { font: bold 34px "Trebuchet MS", Arial, sans-serif; text-anchor: middle; fill: #fff2da; }
     .spark { animation: shimmer 2.8s steps(4) infinite; }
     .book { animation-delay: .3s; }
     .web { animation-delay: .6s; }
     .phone { animation-delay: .9s; }
+    .guard { animation-delay: 1.2s; }
+    .lens { animation-delay: 1.5s; }
+    .gem { animation-delay: 1.8s; }
+    .ice { animation-delay: 2.1s; }
     @keyframes shimmer { 0%, 100% { opacity: 1 } 50% { opacity: .15 } }
     @media (prefers-reduced-motion: reduce) { .spark { animation: none; } }
   </style>
@@ -25,7 +29,7 @@
     </g>
     <path id="star" d="M-4-16h8v12h12v8H4v12h-8V4h-12v-8h12Z" fill="currentColor"/>
   </defs>
-  <rect width="960" height="264" rx="24" fill="#211737"/>
+  <rect width="960" height="512" rx="24" fill="#211737"/>
   <g shape-rendering="crispEdges">
     <!-- Fountain pen and ink -->
     <g transform="translate(28 22)" color="#ff956e">
@@ -90,9 +94,66 @@
       </g>
       <g class="spark phone"><use xlink:href="#star" transform="translate(48 92) scale(.75)"/><use xlink:href="#star" transform="translate(164 44) scale(.75)"/></g>
     </g>
+    <!-- Shield with outstretched arms -->
+    <g transform="translate(28 270)" color="#83edcf">
+      <use xlink:href="#slot"/>
+      <g transform="translate(40 16) scale(4)">
+        <path fill="#170f26" d="M1 3h9V2h3V0h6v2h3v1h9v16h-2v4h-3v3h-3v3h-4v3h-6v-3H9v-3H6v-3H3v-4H1Z"/>
+        <path fill="#83edcf" d="M3 5h8V4h3V2h4v2h3v1h8v13h-2v4h-3v3h-3v2h-3v3h-4v-3h-3v-2H8v-3H5v-4H3Z"/>
+        <path fill="#36798b" d="M16 2h2v2h3v1h8v13h-2v4h-3v3h-3v2h-3v3h-2Z"/>
+        <path fill="#185361" d="M6 8h6V7h3V5h2v2h3v1h6v9h-2v4h-3v2h-3v2h-4v-2h-3v-2H8v-4H6Z"/>
+        <path fill="#ffefb3" d="M14 8h4v4h-4ZM9 13h14v2h-5v3h2v3h-3v-2h-2v2h-3v-3h2v-3H9Z"/>
+        <path fill="#fff2da" d="M3 5h8v1H4v8H3Zm10-1h2V3h2v1h-2v1h-2Z"/>
+      </g>
+      <g class="spark guard"><use xlink:href="#star" transform="translate(32 96) scale(.5)"/><use xlink:href="#star" transform="translate(176 48) scale(.75)"/></g>
+    </g>
+    <!-- Brass loupe -->
+    <g transform="translate(260 270)" color="#ffcf79">
+      <use xlink:href="#slot"/>
+      <g transform="translate(40 16) scale(4)">
+        <path fill="#170f26" d="M12 0h10v2h4v2h2v3h2v11h-2v3h-3v2h-4v2h-9v-1h-1v3H8v3H5v2H0v-7h2v-3h3v-3h2v-2H5V7h2V4h2V2h3Z"/>
+        <path fill="#bc704e" d="M12 2h9v2h4v2h2v3h1v8h-2v3h-3v2H12v-2H9v-3H7V8h2V5h3ZM1 26h2v-3h3v-3h3v2h1v3H7v3H4v2H1Z"/>
+        <path fill="#ffcf79" d="M12 2h10v2h3v3h2v8h-2v3h-3v2H12v-2H9v-3H7V8h2V5h3ZM3 25h2v-2h2v2H5v2H3Z"/>
+        <path fill="#472658" d="M13 5h8v2h2v2h2v5h-2v2h-2v2h-8v-2h-2v-2h-1V9h1V7h2Z"/>
+        <path fill="#b998ff" d="M14 6h6v2h2v2h1v4h-2v2h-8v-2h-1V9h2Z"/>
+        <path fill="#fff2da" d="M12 3h8v1h-8ZM9 6h2v1H9ZM15 7h4v2h-3v2h-2V9h1ZM13 12h2v2h-2Z"/>
+      </g>
+      <g class="spark lens"><use xlink:href="#star" transform="translate(48 52) scale(.75)"/><use xlink:href="#star" x="148" y="122"/></g>
+    </g>
+    <!-- Faceted crystal -->
+    <g transform="translate(492 270)" color="#bd9cff">
+      <use xlink:href="#slot"/>
+      <g transform="translate(40 12) scale(4)">
+        <path fill="#170f26" d="M14 0h4v2h3v2h3v2h2v2h2v16h-3v2h-3v2h-3v2h-2v2h-4v-2h-3v-2H7v-2H5v-2H3V8h2V6h3V4h3V2h3Z"/>
+        <path fill="#7244c7" d="M14 2h4v2h3v2h3v2h2v15h-3v2h-3v2h-3v2h-3v-2h-3v-2H8v-2H5V9h2V7h3V5h2V4h2Z"/>
+        <path fill="#d6b9ff" d="M14 2h3v4h-2v3h-2v3h-3v-2H5V9h2V7h3V5h2V4h2Z"/>
+        <path fill="#ba85ff" d="M10 12h10v9h-2v4h-2v4h-2v-4h-2v-4h-2ZM19 5h2v2h3v2h2v2h-6V9h-1Z"/>
+        <path fill="#9762e4" d="M5 11h3v2h2v7H7v2H5ZM20 21h3v2h-2v2h-3v2h-1v-4h3Z"/>
+        <path fill="#fff2da" d="M12 12h2V9h2V7h1v3h-1v3h-2v4h-2ZM8 8h2v1H8Z"/>
+      </g>
+      <g class="spark gem"><use xlink:href="#star" x="40" y="50"/><use xlink:href="#star" transform="translate(166 100) scale(.5)"/></g>
+    </g>
+    <!-- Penguin with an orange scarf -->
+    <g transform="translate(724 270)" color="#90b8ff">
+      <use xlink:href="#slot"/>
+      <g transform="translate(40 12) scale(4)">
+        <path fill="#170f26" d="M11 1h10v2h3v3h2v9h2v3h2v6h-5v3h3v4H4v-4h3v-3H2v-6h2v-3h2V6h2V3h3Z"/>
+        <path fill="#394278" d="M11 3h10v2h2v2h1v8h-2V7h-3V5h-8V3ZM4 19h2v-2h2v3H6v2H4Zm21-2h1v2h2v3h-2v-2h-1Z"/>
+        <path fill="#fff2da" d="M10 7h5v2h2V7h5v2h1v5h-2v2h-9v-2H9V9h1Zm1 10h10v3h2v6h-2v2H11v-2H9v-6h2Z"/>
+        <path fill="#abc5f9" d="M20 19h2v2h1v5h-2v2H11v-2h8v-2h1Z"/>
+        <path fill="#170f26" d="M12 9h2v3h-2zm6 0h2v3h-2Z"/>
+        <path fill="#ffbf5a" d="M14 12h4v2h-1v1h-2v-1h-1ZM6 28h2v-2h4v1h2v2H6Zm12-1h2v-1h4v2h2v1h-8Z"/>
+        <path fill="#ff7f70" d="M8 15h6v1h5v-1h5v3H10v-1H8Zm13 3h3v5h-3Z"/>
+      </g>
+      <g class="spark ice"><use xlink:href="#star" transform="translate(40 76) scale(.5)"/><use xlink:href="#star" transform="translate(166 48) scale(.75)"/></g>
+    </g>
   </g>
   <text x="132" y="238">Figma</text>
   <text x="364" y="238">Storybook</text>
   <text x="596" y="238">TypeScript</text>
   <text x="828" y="238">SwiftUI</text>
+  <text x="132" y="486">WCAG</text>
+  <text x="364" y="486">UX Research</text>
+  <text x="596" y="486">Software</text>
+  <text x="828" y="486">Linux</text>
 </svg>

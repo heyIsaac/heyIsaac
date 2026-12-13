@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Playground · Aizaki Creative Lab</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root {
+      color-scheme: dark;
+      --ground: #171027;
+      --ink: #fff2da;
+      --panel: #2c2050;
+      --line: #937cbe;
+      --accent: #c4ff71;
+      --accent-ink: #171027;
+      --focus: #ff91ce;
+      --muted: #e1d3ef;
+      --error: #ffa48b;
+      font: 100%/1.5 system-ui, sans-serif;
+    }
+    :root[data-theme="light"] {
+      color-scheme: light;
+      --ground: #fff2da;
+      --ink: #171027;
+      --panel: #fffcf3;
+      --line: #80669c;
+      --accent: #5a339d;
+      --accent-ink: #fff2da;
+      --focus: #ac185f;
+      --muted: #59446d;
+      --error: #9e3322;
+    }
+    body { margin: auto; padding: 20px clamp(16px, 4vw, 48px); max-width: 1050px; background: var(--ground); color: var(--ink); }
+    button, select { padding: 12px 16px; border: 1px solid var(--line); font: inherit; color: var(--ink); background: var(--panel); border-radius: 8px; cursor: pointer; }
+    button:hover, select:hover { border-color: var(--ink); }
+    button:active { transform: translateY(2px); }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+    header, .options, .modes, .toggle, label { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+    header, .options { justify-content: space-between; }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 16px; }
+    header strong { letter-spacing: -.025em; font-size: 1.05rem; }
+    h1 { margin: clamp(28px, 5vw, 60px) 0 14px; font-size: clamp(2.1rem, 7vw, 5rem); line-height: 1; letter-spacing: -.04em; }
+    p { margin: 0; text-wrap: pretty; }
+    .guide { max-width: 65ch; color: var(--muted); }
+    .options { margin: 28px 0 20px; }
+    .modes button[aria-pressed="true"] { background: var(--ink); color: var(--ground); border-color: var(--ink); }
+    .toggle { border: 0; padding-inline: 0; background: transparent; }
+    .rail { display: flex; align-items: center; width: 52px; padding: 4px; border-radius: 20px; background: var(--accent); }
+    .thumb { display: block; width: 20px; height: 20px; border-radius: 50%; background: var(--accent-ink); }
+    [aria-checked="true"] .thumb { transform: translateX(24px); }
+    .bench { display: grid; grid-template-columns: 1.1fr 1fr; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); }
+    .experiment, .source { padding: 28px; min-width: 0; }
+    .experiment { display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+    .experiment label { justify-content: space-between; }
+    .experiment select { max-width: 100%; flex: 1; min-width: 0; }
+    .source { border-inline-start: 1px solid var(--line); }
+    .source h2 { margin: 0; font-size: 1rem; }
+    pre { color: var(--muted); margin: 16px 0 0; font: .91rem/1.6 Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .action { min-height: 70px; background: var(--accent); color: var(--accent-ink); font-weight: 750; font-size: 1.2rem; border: 2px solid transparent; }
+    .action[aria-disabled="true"] { cursor: wait; }
+    .action[aria-busy="true"]::before {
+      content: ""; display: inline-block; vertical-align: -.12em; width: .82em; height: .82em;
+      margin-inline-end: .7em; border: 3px solid; border-radius: 50%; border-right-color: transparent;
+    }
+    .response { min-height: 3em; }
+    [data-state="error"] .response { color: var(--error); }
+    .bench[data-mode="wireframe"] { background: transparent; border-style: dashed; }
+    [data-mode="wireframe"] :is(.action, select) { background: transparent; color: var(--ink); border: 2px dashed currentColor; border-radius: 0; }
+    .note { margin: 18px 0 20px; color: var(--muted); }
+    @media (prefers-reduced-motion: no-preference) {
+      .action[aria-busy="true"]::before { animation: spin .75s linear infinite; }
+      .thumb { transition: transform .28s cubic-bezier(.22, 1, .35, 1); }
+      body, .bench, .action { transition: background-color .23s, color .23s; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+    }
+    @media (max-width: 740px) {
+      .bench { grid-template-columns: 1fr; }
+      .experiment, .source { padding: 16px; }
+      .experiment select { flex-basis: 100%; }
+      .source { border-inline-start: 0; border-top: 1px solid var(--line); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Aizaki Creative Lab</strong>
+    <button id="language" lang="en">English</button>
+  </header>
+  <main>
+    <h1 data-label="headline">Um botão em ação</h1>
+    <p class="guide" data-label="guide">Use Tab para acompanhar o foco. Escolha uma resposta, pressione Enter no botão e veja o HTML mudar durante o envio.</p>
+    <div class="options">
+      <div class="modes" role="group" aria-label="Visual">
+        <button id="wireframe" aria-pressed="false">Wireframe</button>
+        <button id="interface" aria-pressed="true">Interface</button>
+      </div>
+      <button class="toggle" id="theme" role="switch" aria-checked="true">
+        <span class="rail" aria-hidden="true"><span class="thumb"></span></span>
+        <span data-label="theme">Tema escuro</span>
+      </button>
+    </div>
+    <div class="bench" data-mode="interface" data-state="idle">
+      <div class="experiment">
+        <label for="result">
+          <span data-label="response">Resposta</span>
+          <select id="result">
+            <option value="success" data-label="success">Sucesso</option>
+            <option value="error" data-label="error">Falha na primeira tentativa</option>
+          </select>
+        </label>
+        <button class="action" aria-busy="false" aria-disabled="false">Enviar</button>
+        <p class="response" role="status" aria-live="polite"></p>
+      </div>
+      <div class="source">
+        <h2 data-label="markup">HTML do botão</h2>
+        <pre><code></code></pre>
+      </div>
+    </div>
+    <p class="note" data-label="note">Simulação local. O botão mantém o foco durante o envio e bloqueia cliques repetidos.</p>
+  </main>
+  <script>
+    const labels = {
+      pt: {
+        headline: 'Um botão em ação',
+        guide: 'Use Tab para acompanhar o foco. Escolha uma resposta, pressione Enter no botão e veja o HTML mudar durante o envio.',
+        theme: 'Tema escuro', response: 'Resposta', success: 'Sucesso', error: 'Falha na primeira tentativa',
+        markup: 'HTML do botão', note: 'Simulação local. O botão mantém o foco durante o envio e bloqueia cliques repetidos.',
+        actions: { idle: 'Enviar', pending: 'Enviando…', success: 'Enviar de novo', error: 'Tentar novamente' },
+        feedback: { idle: 'Pronto para testar.', pending: 'Aguardando resposta…', success: 'Enviado com sucesso.', error: 'A conexão caiu. Tente novamente.' },
+      },
+      en: {
+        headline: 'A button in action',
+        guide: 'Press Tab to follow keyboard focus. Choose a response, press Enter on the button and watch the HTML change during submission.',
+        theme: 'Dark theme', response: 'Response', success: 'Success', error: 'Fail on first try',
+        markup: 'Button HTML', note: 'Local simulation. The button keeps focus and ignores repeated clicks while sending.',
+        actions: { idle: 'Send', pending: 'Sending…', success: 'Send again', error: 'Retry' },
+        feedback: { idle: 'Ready to test.', pending: 'Waiting for a response…', success: 'Sent successfully.', error: 'Connection lost. Please retry.' },
+      }
+    };
+    const root = document.documentElement;
+    const language = document.querySelector('#language');
+    const theme = document.querySelector('#theme');
+    const bench = document.querySelector('.bench');
+    const result = document.querySelector('#result');
+    const action = document.querySelector('.action');
+    const response = document.querySelector('.response');
+    const code = document.querySelector('code');
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    const preferred = navigator.language.startsWith('pt') ? 'pt' : 'en';
+
+    function renderState(state) {
+      const text = labels[root.lang.slice(0, 2)];
+      const pending = state === 'pending';
+      bench.dataset.state = state;
+      result.disabled = pending;
+      action.setAttribute('aria-disabled', String(pending));
+      action.setAttribute('aria-busy', String(pending));
+      action.textContent = text.actions[state];
+      response.textContent = text.feedback[state];
+      code.textContent = action.outerHTML.replaceAll(' aria-', '\n  aria-')
+        .replace('>', '>\n  ').replace('</button>', '\n</button>');
+    }
+
+    function localize() {
+      const locale = location.hash === '#pt' ? 'pt' : location.hash === '#en' ? 'en' : preferred;
+      root.lang = locale === 'pt' ? 'pt-BR' : 'en';
+      language.lang = locale === 'pt' ? 'en' : 'pt-BR';
+      language.textContent = locale === 'pt' ? 'English' : 'Português';
+      for (const node of document.querySelectorAll('[data-label]')) {
+        node.textContent = labels[locale][node.dataset.label];
+      }
+      renderState(bench.dataset.state);
+    }
+
+    language.addEventListener('click', () => { location.hash = language.lang.slice(0, 2); });
+    window.addEventListener('hashchange', localize);
+    localize();
+
+    function setTheme(dark) {
+      theme.setAttribute('aria-checked', String(dark));
+      root.dataset.theme = dark ? 'dark' : 'light';
+    }
+    setTheme(matchMedia('(prefers-color-scheme: dark)').matches);
+    theme.addEventListener('click', () => setTheme(root.dataset.theme !== 'dark'));
+
+    const modes = document.querySelectorAll('.modes button');
+    for (const button of modes) {
+      button.addEventListener('click', () => {
+        bench.dataset.mode = button.id;
+        for (const mode of modes) mode.setAttribute('aria-pressed', String(button === mode));
+      });
+    }
+    result.addEventListener('change', () => renderState('idle'));
+    action.addEventListener('click', () => {
+      if (bench.dataset.state === 'pending') return;
+      const retry = bench.dataset.state === 'error';
+      const outcome = retry ? 'success' : result.value;
+      renderState('pending');
+      setTimeout(() => {
+        renderState(outcome);
+        if (outcome === 'success' && !motion.matches && action.animate) {
+          // Sample a damped spring with an initial compression of 5%.
+          const spring = Array.from({ length: 31 }, (_, frame) => {
+            const t = frame / 30;
+            const scale = 1 - .05 * Math.exp(-5 * t) * Math.cos(13 * t);
+            return { transform: 'scale(' + scale + ')' };
+          });
+          action.animate(spring, { duration: 500 });
+        }
+      }, 1300);
+    });
+  </script>
+</body>
+</html>

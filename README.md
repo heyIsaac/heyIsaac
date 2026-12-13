@@ -6,7 +6,7 @@ Hey, I'm **Isaac Andrade**, a Product Designer at **ilegra** based in Fortaleza,
 
 My favorite part of design engineering? Following a component from its first sketch in Figma all the way to what happens when someone presses `Tab`.
 
-[Portfolio ↗](https://aizaki.space) · [Email me ↗](mailto:devzac.andrade@gmail.com) · [Browse my repositories ↗](https://github.com/heyIsaac?tab=repositories)
+[Portfolio ↗](https://aizaki.space) · [Email me ↗](mailto:devzac.andrade@gmail.com) · [Repositories ↗](https://github.com/heyIsaac?tab=repositories)
 
 ## 🎮 Pick a project
 
@@ -23,7 +23,7 @@ My favorite part of design engineering? Following a component from its first ske
 **Try it out** · [Open ANOMALY ↗](https://anomaly-jalau.vercel.app/) to see how a public purchase compares with similar contracts. A price outlier is a starting point for a question, never a verdict.
 
 <details>
-<summary><b>See all four animated demos and the code</b></summary>
+<summary><b>View demos and code</b></summary>
 
 <a href="https://github.com/heyIsaac/Anomaly"><img width="100%" src="./assets/aizaki/demo-anomaly.svg" alt="ANOMALY · A price marked against the quartiles of comparable contracts."></a>
 
@@ -53,14 +53,20 @@ What would a hand-drawn line look like as a mountain range? This experiment turn
 
 ## Tool inventory
 
-<img width="100%" src="./assets/aizaki/inventory.svg" alt="Four RPG items represent Figma, Storybook, TypeScript and SwiftUI.">
+<img width="100%" src="./assets/aizaki/inventory.svg" alt="Eight RPG items represent Figma, Storybook, TypeScript, SwiftUI, accessibility, research, software engineering and Linux.">
 
 - **Product design** · User research, usability testing, prototyping in Figma
 - **Design systems** · Component variants, Storybook, accessibility (WCAG)
 - **Web** · TypeScript, React, Next.js, Tailwind CSS
 - **Mobile** · React Native, Expo, SwiftUI
 
-Lately I've been exploring how a design system can describe keyboard focus, loading and error states as clearly as it describes colors and spacing.
+## Design Engineering Playground
+
+When you press `Tab`, where does focus go? In this experiment it moves through the controls and stays on the button during submission, even if the connection drops.
+
+<img width="100%" src="./assets/aizaki/playground.svg" alt="Tab moves focus, the theme changes and the button shows loading and success.">
+
+To try it with your keyboard, download the [playground HTML](./docs/playground.html) and open it in a browser. Simulate a failed request and watch the button’s markup change.
 
 ## How I got here
 
@@ -73,21 +79,42 @@ Lately I've been exploring how a design system can describe keyboard focus, load
 
 I study Web Design at **FIAP** and Software Engineering at **Jala University**.
 
-## Contribution garden
+## Fortaleza in pixels
 
-<img width="100%" src="./assets/aizaki/world.svg" alt="365 days of GitHub activity in pixel art, with Káki and a lighthouse on the horizon.">
+<img width="100%" src="./assets/aizaki/world.svg" alt="Fortaleza’s waterfront with 26 towers, Káki and a 365-day contribution calendar.">
 
-[View the last 365 days at full size](./assets/aizaki/world.svg)
+Each building covers 14 days of my GitHub activity. Every active day adds a floor. The sky follows Fortaleza time and the weather is part of the illustration.
 
-Each column is a week, with Sunday at the top. Water marks days with no contributions. As activity increases, sand gives way to sprouts, bushes and flowers.
+[View all 365 days at full size](./assets/aizaki/world.svg) · Each column starts on Sunday. From least to most active, the tiles show water, sand, sprouts, bushes and flowers.
+
+## Káki’s desk
+
+<img width="100%" src="./assets/aizaki/kaki.svg" alt="Káki at a mechanical keyboard. The monitor rests at night and three gems track milestones.">
+
+The gems above the screen light up when I reach 7, 30 and 100 active days in the past year. Every so often, Káki turns gold.
 
 <details>
-<summary><b>👾 Bonus level · Meet Káki</b></summary>
+<summary><b>Give a biscuit or vote on a color</b></summary>
 
-That little monitor with cat ears is Káki, the lab mascot. When I'm away from Figma, I'm probably playing a game or tweaking [my Arch Linux + Hyprland setup](https://github.com/heyIsaac/myDotfiles).
+Each link opens a public issue. Submit it with the prefilled title to participate. The desk refreshes four times a day.
+
+[Give a biscuit](https://github.com/heyIsaac/heyIsaac/issues/new?title=%5BKaki%5D%20feed&body=A%20request%20for%20K%C3%A1ki%E2%80%99s%20desk.) · [Vote mint](https://github.com/heyIsaac/heyIsaac/issues/new?title=%5BKaki%5D%20mint&body=A%20request%20for%20K%C3%A1ki%E2%80%99s%20desk.) · [Vote pink](https://github.com/heyIsaac/heyIsaac/issues/new?title=%5BKaki%5D%20berry&body=A%20request%20for%20K%C3%A1ki%E2%80%99s%20desk.)
+
+The biscuit lasts 24 hours. Your most recent vote in the past seven days counts among the latest 100 entries. Ties bring back the classic color.
+
+[Leave a note in Discussions](https://github.com/heyIsaac/heyIsaac/discussions)
 
 </details>
 
-<img width="100%" src="./assets/aizaki/kaki.svg" alt="Káki jumps for a star and gets heart-shaped eyes.">
+<details>
+<summary><b>👾 Bonus level · Boot Aizaki OS</b></summary>
+
+<a href="./docs/os-en.md"><img width="100%" src="./assets/aizaki/os.svg" alt="Start The Missing Pixel in Aizaki OS."></a>
+
+When I’m away from Figma, I’m probably gaming or tweaking [Arch Linux with Hyprland](https://github.com/heyIsaac/myDotfiles). I hid a little adventure in the lab. Can you relight the lighthouse?
+
+[Play The Missing Pixel](./docs/os-en.md) · [Explore the design system](./docs/design-system.md#english)
+
+</details>
 
 **Have a component that's fun to design and tricky to build?** [Tell me about it ↗](mailto:devzac.andrade@gmail.com)
